@@ -80,6 +80,18 @@ A result that misses any line fails, and the failure is reported first.
 conversion, each check, the quote check, the scorer, the baseline, the report, the demo page, and a full run of both
 sets on the key's readings.
 
+## Corrections before the held-out run
+
+2026-12-10, after the first development run (runs/dev-model-20261210-093120, $0.2706), before any held-out run:
+1. **Key correction (development set only):** the Brightwater layout prints "Ln", the invoice's own line number, not a
+   PO line. The key had listed PO lines 1 to 3 for those rows; the model correctly read none. The generator and
+   `data/keys/dev.json` were corrected (9 po_line fields). The held-out key did not change.
+2. **Engine change:** a printed item id is tried both as the buyer's SKU and as the supplier's part number (both exact
+   joins in the item list). The Ostrander layout prints "Item OP-BX12" without saying whose number it is; the model
+   filed it as the supplier's part, and the first engine found no item (4 false "item not on the order").
+3. **Prompt version 2:** an id in an item column is read as the SKU unless labelled as the supplier's catalogue number.
+The pass rule did not change.
+
 ## Results
 
 None yet.

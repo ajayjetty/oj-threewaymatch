@@ -80,7 +80,7 @@
    "lines": [
     {
      "line_no": 1,
-     "po_line": "1",
+     "po_line": "",
      "sku": "LAB-0217",
      "supplier_part": "",
      "quantity": "1000",
@@ -93,7 +93,7 @@
     },
     {
      "line_no": 2,
-     "po_line": "2",
+     "po_line": "",
      "sku": "LAB-0330",
      "supplier_part": "",
      "quantity": "20",
@@ -106,7 +106,7 @@
     },
     {
      "line_no": 3,
-     "po_line": "3",
+     "po_line": "",
      "sku": "LAB-0412",
      "supplier_part": "",
      "quantity": "5000",
@@ -141,7 +141,7 @@
    "lines": [
     {
      "line_no": 1,
-     "po_line": "1",
+     "po_line": "",
      "sku": "LAB-0505",
      "supplier_part": "",
      "quantity": "6",
@@ -154,7 +154,7 @@
     },
     {
      "line_no": 2,
-     "po_line": "2",
+     "po_line": "",
      "sku": "LAB-0217",
      "supplier_part": "",
      "quantity": "4",
@@ -189,7 +189,7 @@
    "lines": [
     {
      "line_no": 1,
-     "po_line": "1",
+     "po_line": "",
      "sku": "LAB-0217",
      "supplier_part": "",
      "quantity": "1000",
@@ -202,7 +202,7 @@
     },
     {
      "line_no": 2,
-     "po_line": "2",
+     "po_line": "",
      "sku": "LAB-0330",
      "supplier_part": "",
      "quantity": "20",
@@ -215,7 +215,7 @@
     },
     {
      "line_no": 3,
-     "po_line": "3",
+     "po_line": "",
      "sku": "LAB-0412",
      "supplier_part": "",
      "quantity": "5000",
@@ -529,7 +529,7 @@
    "lines": [
     {
      "line_no": 1,
-     "po_line": "1",
+     "po_line": "",
      "sku": "LAB-0330",
      "supplier_part": "",
      "quantity": "672",

@@ -327,8 +327,7 @@ def lay_brightwater(inv, sup, lines, sub, tax, total, rate_label):
         r = (f"{l['no']:<4}{l['sku']:<11}{l['item'][3][:33]:<34}{grp(l['qty']):>7}  {l['unit']:<5}"
              f"{'$' + str(l['price']):>11}{us(l['amount']):>11}")
         out.append(r)
-        rows.append(dict(quote=r.strip(), po_line=str(l["po_line"]) if l["po_line"] else "", sku=l["sku"],
-                         supplier_part="", pack_size=""))
+        rows.append(dict(quote=r.strip(), po_line="", sku=l["sku"], supplier_part="", pack_size=""))  # "Ln" is the invoice line
     st = f"{'':<46}Subtotal:{us(sub):>14}"
     tx = f"{'':<46}Sales tax {rate_label}:{us(tax):>9}"
     tt = f"{'':<46}Total due:{us(total):>13}"

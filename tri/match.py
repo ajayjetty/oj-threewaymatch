@@ -35,10 +35,14 @@ class Engine:
 
     def item_for(self, line, supplier_id):
         """The item a printed line names: by SKU, else by the supplier's part number in the item list."""
-        if line.get("sku") and line["sku"] in self.d["items"]:
-            return self.d["items"][line["sku"]]
-        if line.get("supplier_part") and supplier_id:
-            sku = self.d["parts"].get((supplier_id, line["supplier_part"]))
+        # A printed id is tried as the buyer's SKU and as the supplier's part number: the page does not always say
+        # whose number it is. Both are exact joins on typed ids in the item list.
+        for printed in (line.get("sku"), line.get("supplier_part")):
+            if not printed:
+                continue
+            if printed in self.d["items"]:
+                return self.d["items"][printed]
+            sku = self.d["parts"].get((supplier_id, printed)) if supplier_id else None
             if sku:
                 return self.d["items"][sku]
         return None

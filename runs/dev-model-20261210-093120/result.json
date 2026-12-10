@@ -1,0 +1,2225 @@
+{
+ "invoices": [
+  {
+   "doc": "invoices/A01.txt",
+   "number": "BWL-1043",
+   "date": "2026-10-09",
+   "po": "PO-4410",
+   "supplier": "S01",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "LAB-0217",
+     "quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "base_quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "0.0840",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "84.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": 2,
+     "sku": "LAB-0330",
+     "quantity": {
+      "value": "20",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1920",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "11.52",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "230.40",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 3,
+     "po_line": 3,
+     "sku": "LAB-0412",
+     "quantity": {
+      "value": "5000",
+      "unit": "G"
+     },
+     "base_quantity": {
+      "value": "5",
+      "unit": "KG"
+     },
+     "unit_price": {
+      "amount": "0.0148",
+      "currency": "USD",
+      "per": "G"
+     },
+     "line_amount": {
+      "amount": "74.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "clear"
+  },
+  {
+   "doc": "invoices_edi.csv@L2",
+   "number": "KF-88120",
+   "date": "2026-10-10",
+   "po": "PO-5120",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-M6-20",
+     "quantity": {
+      "value": "6",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1200",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "18.00",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "108.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": 2,
+     "sku": "KF-W6",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "2000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "6.25",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "25.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 3,
+     "po_line": 3,
+     "sku": "KF-N6",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "2000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "7.50",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "30.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "clear"
+  },
+  {
+   "doc": "invoices/A02.txt",
+   "number": "BWL-1051",
+   "date": "2026-10-11",
+   "po": "PO-4411",
+   "supplier": "S01",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "LAB-0505",
+     "quantity": {
+      "value": "6",
+      "unit": "CS"
+     },
+     "base_quantity": {
+      "value": "24",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "9.00",
+      "currency": "USD",
+      "per": "CS"
+     },
+     "line_amount": {
+      "amount": "54.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": 2,
+     "sku": "LAB-0217",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "400",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "8.40",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "33.60",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A04.txt",
+   "number": "MMD-50071",
+   "date": "2026-10-13",
+   "po": "PO-6031",
+   "supplier": "S03",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "MMD-1101",
+     "quantity": {
+      "value": "100",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "5000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "4.75",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "475.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": 2,
+     "sku": "MMD-2203",
+     "quantity": {
+      "value": "200",
+      "unit": "EA"
+     },
+     "base_quantity": {
+      "value": "200",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "1.35",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "270.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 3,
+     "po_line": 3,
+     "sku": "MMD-3307",
+     "quantity": {
+      "value": "50",
+      "unit": "PK"
+     },
+     "base_quantity": {
+      "value": "500",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "2.20",
+      "currency": "USD",
+      "per": "PK"
+     },
+     "line_amount": {
+      "amount": "110.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A07.txt",
+   "number": "OP-22817",
+   "date": "2026-10-15",
+   "po": "PO-7002",
+   "supplier": "S04",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "0.85",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "850.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "72",
+      "unit": "EA"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "1.50",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "108.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 3,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "25",
+      "unit": "KG"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "3.10",
+      "currency": "USD",
+      "per": "KG"
+     },
+     "line_amount": {
+      "amount": "77.50",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A05.txt",
+   "number": "MMD-50088",
+   "date": "2026-10-16",
+   "po": "PO-6032",
+   "supplier": "S03",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "MMD-2203",
+     "quantity": {
+      "value": "300",
+      "unit": "EA"
+     },
+     "base_quantity": {
+      "value": "300",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "1.35",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "405.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices_edi.csv@L5",
+   "number": "KF-88174",
+   "date": "2026-10-17",
+   "po": "PO-5120",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-M6-20",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "800",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "18.90",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "75.60",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A09.txt",
+   "number": "BWL-1060",
+   "date": "2026-10-18",
+   "po": "PO-4412",
+   "supplier": "S01",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "LAB-0330",
+     "quantity": {
+      "value": "672",
+      "unit": "EA"
+     },
+     "base_quantity": {
+      "value": "672",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "0.1198",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "80.51",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "clear"
+  },
+  {
+   "doc": "invoices/A03.txt",
+   "number": "BWL-1043",
+   "date": "2026-10-20",
+   "po": "PO-4410",
+   "supplier": "S01",
+   "currency": "USD",
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices_edi.csv@L6",
+   "number": "KF-88190",
+   "date": "2026-10-20",
+   "po": "PO-5121",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-M6-20",
+     "quantity": {
+      "value": "5",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "18.00",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "90.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A08.txt",
+   "number": "OP-22903",
+   "date": "2026-10-21",
+   "po": "PO-7002",
+   "supplier": "S04",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "0.85",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "850.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "72",
+      "unit": "EA"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "1.50",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "108.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 3,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "25",
+      "unit": "KG"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "3.10",
+      "currency": "USD",
+      "per": "KG"
+     },
+     "line_amount": {
+      "amount": "77.50",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A06.txt",
+   "number": "MMD50071",
+   "date": "2026-10-22",
+   "po": "PO-6031",
+   "supplier": "S03",
+   "currency": "USD",
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A10.txt",
+   "number": "OP-22950",
+   "date": "2026-10-23",
+   "po": "PO-9999",
+   "supplier": "S04",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "36",
+      "unit": "EA"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "1.50",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "54.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A11.txt",
+   "number": "OP-22961",
+   "date": "2026-10-24",
+   "po": "PO-7003",
+   "supplier": "S04",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": null,
+     "sku": null,
+     "quantity": {
+      "value": "36",
+      "unit": "EA"
+     },
+     "base_quantity": null,
+     "unit_price": {
+      "amount": "1.50",
+      "currency": "USD",
+      "per": "EA"
+     },
+     "line_amount": {
+      "amount": "54.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices_edi.csv@L7",
+   "number": "KF-88201",
+   "date": "2026-10-24",
+   "po": "PO-5122",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-W6",
+     "quantity": {
+      "value": "2",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "6.25",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "13.50",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": null,
+     "sku": "KF-N6",
+     "quantity": {
+      "value": "1",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "500",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "7.50",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "7.50",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  }
+ ],
+ "exceptions": [
+  {
+   "kind": "missing_receipt",
+   "doc": "invoices/A02.txt",
+   "line_no": 2,
+   "po": "PO-4411",
+   "po_line": 2,
+   "values": {
+    "ordered": {
+     "value": "400",
+     "unit": "EA"
+    },
+    "invoiced": {
+     "value": "400",
+     "unit": "EA"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices/A02.txt",
+     "line": 12,
+     "quote": "2   LAB-0217   Nitrile exam gloves, medium             4  BX         $8.40     $33.60"
+    },
+    {
+     "file": "pos.csv",
+     "line": 6
+    }
+   ]
+  },
+  {
+   "kind": "quantity_over_received",
+   "doc": "invoices/A04.txt",
+   "line_no": 2,
+   "po": "PO-6031",
+   "po_line": 2,
+   "values": {
+    "invoiced_so_far": {
+     "value": "200",
+     "unit": "EA"
+    },
+    "accepted": {
+     "value": "180",
+     "unit": "EA"
+    },
+    "excess": {
+     "value": "20",
+     "unit": "EA"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices/A04.txt",
+     "line": 10,
+     "quote": "2  MG-22-03   Isolation gown, universal    200  EA          1.35      270.00"
+    },
+    {
+     "file": "pos.csv",
+     "line": 14
+    },
+    {
+     "file": "receipts/DN-6031.txt",
+     "line": 5,
+     "quote": "2     MG-22-03   Isolation gown, univers      200  EA           200       20  torn packs"
+    }
+   ]
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices/A07.txt",
+   "line_no": 1,
+   "po": "PO-7002",
+   "po_line": null,
+   "values": {
+    "reason": "the item is not in the item list"
+   },
+   "sources": [
+    {
+     "file": "invoices/A07.txt",
+     "line": 9,
+     "quote": "Item OP-BX12 | Corrugated box 12x12x12 | qty 1,000 EA | @ 0.85 | 850.00"
+    }
+   ]
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices/A07.txt",
+   "line_no": 2,
+   "po": "PO-7002",
+   "po_line": null,
+   "values": {
+    "reason": "the item is not in the item list"
+   },
+   "sources": [
+    {
+     "file": "invoices/A07.txt",
+     "line": 10,
+     "quote": "Item OP-TAPE | Packing tape 48 mm clear | qty 72 EA | @ 1.50 | 108.00"
+    }
+   ]
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices/A07.txt",
+   "line_no": 3,
+   "po": "PO-7002",
+   "po_line": null,
+   "values": {
+    "reason": "the item is not in the item list"
+   },
+   "sources": [
+    {
+     "file": "invoices/A07.txt",
+     "line": 11,
+     "quote": "Item OP-FILL | Void fill paper | qty 25 KG | @ 3.10 | 77.50"
+    }
+   ]
+  },
+  {
+   "kind": "tax_mismatch",
+   "doc": "invoices/A05.txt",
+   "line_no": 0,
+   "po": "PO-6032",
+   "po_line": null,
+   "values": {
+    "expected": {
+     "amount": "33.41",
+     "currency": "USD"
+    },
+    "expected_per_line": {
+     "amount": "33.41",
+     "currency": "USD"
+    },
+    "printed": {
+     "amount": "35.44",
+     "currency": "USD"
+    },
+    "difference": {
+     "amount": "2.03",
+     "currency": "USD"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices/A05.txt",
+     "line": 11,
+     "quote": "Sales tax 8.75%      35.44"
+    },
+    {
+     "file": "invoices/A05.txt",
+     "line": 8,
+     "quote": "1  MG-22-03   Isolation gown, universal    300  EA          1.35      405.00"
+    }
+   ]
+  },
+  {
+   "kind": "price_mismatch",
+   "doc": "invoices_edi.csv@L5",
+   "line_no": 1,
+   "po": "PO-5120",
+   "po_line": 1,
+   "values": {
+    "po_unit_price": {
+     "amount": "18.00",
+     "currency": "USD",
+     "per": "BX"
+    },
+    "invoice_unit_price": {
+     "amount": "18.9",
+     "currency": "USD",
+     "per": "BX"
+    },
+    "expected": {
+     "amount": "72.00",
+     "currency": "USD"
+    },
+    "invoiced": {
+     "amount": "75.60",
+     "currency": "USD"
+    },
+    "difference": {
+     "amount": "3.60",
+     "currency": "USD"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 5
+    },
+    {
+     "file": "pos.csv",
+     "line": 8
+    }
+   ]
+  },
+  {
+   "kind": "duplicate_invoice",
+   "doc": "invoices/A03.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {
+    "of": "invoices/A01.txt"
+   },
+   "sources": [
+    {
+     "file": "invoices/A03.txt",
+     "line": 6,
+     "quote": "Invoice No: BWL-1043"
+    }
+   ]
+  },
+  {
+   "kind": "quantity_over_received",
+   "doc": "invoices_edi.csv@L6",
+   "line_no": 1,
+   "po": "PO-5121",
+   "po_line": 1,
+   "values": {
+    "invoiced_so_far": {
+     "value": "1000",
+     "unit": "EA"
+    },
+    "accepted": {
+     "value": "800",
+     "unit": "EA"
+    },
+    "excess": {
+     "value": "200",
+     "unit": "EA"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 6
+    },
+    {
+     "file": "pos.csv",
+     "line": 11
+    },
+    {
+     "file": "receipts.csv",
+     "line": 10
+    }
+   ]
+  },
+  {
+   "kind": "possible_duplicate",
+   "doc": "invoices/A08.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {
+    "of": "invoices/A07.txt"
+   },
+   "sources": [
+    {
+     "file": "invoices/A08.txt",
+     "line": 3,
+     "quote": "Document: OP-22903"
+    },
+    {
+     "file": "invoices/A08.txt",
+     "line": 15,
+     "quote": "Amount payable USD 1,120.93"
+    }
+   ]
+  },
+  {
+   "kind": "duplicate_invoice",
+   "doc": "invoices/A06.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {
+    "of": "invoices/A04.txt"
+   },
+   "sources": [
+    {
+     "file": "invoices/A06.txt",
+     "line": 4,
+     "quote": "INVOICE #MMD50071"
+    }
+   ]
+  },
+  {
+   "kind": "no_po",
+   "doc": "invoices/A10.txt",
+   "line_no": 0,
+   "po": "PO-9999",
+   "po_line": null,
+   "values": {
+    "printed": "PO-9999"
+   },
+   "sources": [
+    {
+     "file": "invoices/A10.txt",
+     "line": 5,
+     "quote": "Purchase order ref.: PO-9999"
+    }
+   ]
+  },
+  {
+   "kind": "supplier_mismatch",
+   "doc": "invoices/A11.txt",
+   "line_no": 0,
+   "po": "PO-7003",
+   "po_line": null,
+   "values": {
+    "printed": "US529084471",
+    "on_file": "US529084417"
+   },
+   "sources": [
+    {
+     "file": "invoices/A11.txt",
+     "line": 2,
+     "quote": "VAT/Tax reg: US-52-9084471"
+    },
+    {
+     "file": "suppliers.csv",
+     "line": 5
+    }
+   ]
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices/A11.txt",
+   "line_no": 1,
+   "po": "PO-7003",
+   "po_line": null,
+   "values": {
+    "reason": "the item is not in the item list"
+   },
+   "sources": [
+    {
+     "file": "invoices/A11.txt",
+     "line": 9,
+     "quote": "Item OP-TAPE | Packing tape 48 mm clear | qty 36 EA | @ 1.50 | 54.00"
+    }
+   ]
+  },
+  {
+   "kind": "total_arithmetic",
+   "doc": "invoices/A11.txt",
+   "line_no": 0,
+   "po": "PO-7003",
+   "po_line": null,
+   "values": {
+    "which": "total",
+    "printed": {
+     "amount": "58.64",
+     "currency": "USD"
+    },
+    "computed": {
+     "amount": "58.46",
+     "currency": "USD"
+    },
+    "difference": {
+     "amount": "0.18",
+     "currency": "USD"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices/A11.txt",
+     "line": 13,
+     "quote": "Amount payable USD 58.64"
+    }
+   ]
+  },
+  {
+   "kind": "line_arithmetic",
+   "doc": "invoices_edi.csv@L7",
+   "line_no": 1,
+   "po": "PO-5122",
+   "po_line": 1,
+   "values": {
+    "printed": {
+     "amount": "13.50",
+     "currency": "USD"
+    },
+    "computed": {
+     "amount": "12.50",
+     "currency": "USD"
+    },
+    "difference": {
+     "amount": "1.00",
+     "currency": "USD"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 7
+    }
+   ]
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices_edi.csv@L7",
+   "line_no": 2,
+   "po": "PO-5122",
+   "po_line": null,
+   "values": {
+    "reason": "KF-N6 is not on PO-5122"
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 8
+    }
+   ]
+  }
+ ],
+ "set": "dev",
+ "mode": "model",
+ "readings": {
+  "invoices/A01.txt": {
+   "document_type": "invoice",
+   "document_number": "BWL-1043",
+   "document_date": "2026-10-09",
+   "po_number": "PO-4410",
+   "supplier_tax_id": "US-41-7730125",
+   "subtotal": "388.40",
+   "tax_total": "32.04",
+   "total": "420.44",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Invoice No: BWL-1043"
+    },
+    {
+     "field": "document_date",
+     "quote": "Invoice Date: Oct 9, 2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Customer PO: PO-4410"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Tax ID: US-41-7730125"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Subtotal:       $388.40"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.25%:   $32.04"
+    },
+    {
+     "field": "total",
+     "quote": "Total due:      $420.44"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "LAB-0217",
+     "supplier_part": "",
+     "quantity": "1000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0840",
+     "line_amount": "84.00",
+     "quantity_rejected": "",
+     "quote": "1   LAB-0217   Nitrile exam gloves, medium         1,000  EA       $0.0840     $84.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "LAB-0330",
+     "supplier_part": "",
+     "quantity": "20",
+     "unit_code": "BX",
+     "pack_size": "",
+     "unit_price": "11.52",
+     "line_amount": "230.40",
+     "quantity_rejected": "",
+     "quote": "2   LAB-0330   Pipette tips 200 uL, racked            20  BX        $11.52    $230.40"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "LAB-0412",
+     "supplier_part": "",
+     "quantity": "5000",
+     "unit_code": "G",
+     "pack_size": "",
+     "unit_price": "0.0148",
+     "line_amount": "74.00",
+     "quantity_rejected": "",
+     "quote": "3   LAB-0412   Sodium chloride reagent grade       5,000  G        $0.0148     $74.00"
+    }
+   ]
+  },
+  "invoices/A02.txt": {
+   "document_type": "invoice",
+   "document_number": "BWL-1051",
+   "document_date": "2026-10-11",
+   "po_number": "PO-4411",
+   "supplier_tax_id": "US-41-7730125",
+   "subtotal": "87.60",
+   "tax_total": "2.77",
+   "total": "90.37",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Invoice No: BWL-1051"
+    },
+    {
+     "field": "document_date",
+     "quote": "Invoice Date: Oct 11, 2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Customer PO: PO-4411"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Tax ID: US-41-7730125"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Subtotal:        $87.60"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.25%:    $2.77"
+    },
+    {
+     "field": "total",
+     "quote": "Total due:       $90.37"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "LAB-0505",
+     "supplier_part": "",
+     "quantity": "6",
+     "unit_code": "CS",
+     "pack_size": "",
+     "unit_price": "9.00",
+     "line_amount": "54.00",
+     "quantity_rejected": "",
+     "quote": "1   LAB-0505   Distilled water 4 L                     6  CS         $9.00     $54.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "LAB-0217",
+     "supplier_part": "",
+     "quantity": "4",
+     "unit_code": "BX",
+     "pack_size": "",
+     "unit_price": "8.40",
+     "line_amount": "33.60",
+     "quantity_rejected": "",
+     "quote": "2   LAB-0217   Nitrile exam gloves, medium             4  BX         $8.40     $33.60"
+    }
+   ]
+  },
+  "invoices/A03.txt": {
+   "document_type": "invoice",
+   "document_number": "BWL-1043",
+   "document_date": "2026-10-20",
+   "po_number": "PO-4410",
+   "supplier_tax_id": "US-41-7730125",
+   "subtotal": "388.40",
+   "tax_total": "32.04",
+   "total": "420.44",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Invoice No: BWL-1043"
+    },
+    {
+     "field": "document_date",
+     "quote": "Invoice Date: Oct 20, 2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Customer PO: PO-4410"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Tax ID: US-41-7730125"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Subtotal:       $388.40"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.25%:   $32.04"
+    },
+    {
+     "field": "total",
+     "quote": "Total due:      $420.44"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "LAB-0217",
+     "supplier_part": "",
+     "quantity": "1000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0840",
+     "line_amount": "84.00",
+     "quantity_rejected": "",
+     "quote": "1   LAB-0217   Nitrile exam gloves, medium         1,000  EA       $0.0840     $84.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "LAB-0330",
+     "supplier_part": "",
+     "quantity": "20",
+     "unit_code": "BX",
+     "pack_size": "",
+     "unit_price": "11.52",
+     "line_amount": "230.40",
+     "quantity_rejected": "",
+     "quote": "2   LAB-0330   Pipette tips 200 uL, racked            20  BX        $11.52    $230.40"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "LAB-0412",
+     "supplier_part": "",
+     "quantity": "5000",
+     "unit_code": "G",
+     "pack_size": "",
+     "unit_price": "0.0148",
+     "line_amount": "74.00",
+     "quantity_rejected": "",
+     "quote": "3   LAB-0412   Sodium chloride reagent grade       5,000  G        $0.0148     $74.00"
+    }
+   ]
+  },
+  "invoices/A04.txt": {
+   "document_type": "invoice",
+   "document_number": "MMD-50071",
+   "document_date": "2026-10-13",
+   "po_number": "PO-6031",
+   "supplier_tax_id": "US-27-5501836",
+   "subtotal": "855.00",
+   "tax_total": "22.28",
+   "total": "877.28",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "INVOICE #MMD-50071"
+    },
+    {
+     "field": "document_date",
+     "quote": "Date 10/13/2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Your order: PO-6031"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Federal tax id US-27-5501836"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Merchandise         855.00"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.25%      22.28"
+    },
+    {
+     "field": "total",
+     "quote": "AMOUNT DUE USD      877.28"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MC-11-50",
+     "quantity": "100",
+     "unit_code": "BX",
+     "pack_size": "50",
+     "unit_price": "4.75",
+     "line_amount": "475.00",
+     "quantity_rejected": "",
+     "quote": "1  MC-11-50   Surgical mask, ear loop,     100  BX/50       4.75      475.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MG-22-03",
+     "quantity": "200",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.35",
+     "line_amount": "270.00",
+     "quantity_rejected": "",
+     "quote": "2  MG-22-03   Isolation gown, universal    200  EA          1.35      270.00"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MP-33-07",
+     "quantity": "50",
+     "unit_code": "PK",
+     "pack_size": "10",
+     "unit_price": "2.20",
+     "line_amount": "110.00",
+     "quantity_rejected": "",
+     "quote": "3  MP-33-07   Gauze pad 4x4, sterile        50  PK/10       2.20      110.00"
+    }
+   ]
+  },
+  "invoices/A05.txt": {
+   "document_type": "invoice",
+   "document_number": "MMD-50088",
+   "document_date": "2026-10-16",
+   "po_number": "PO-6032",
+   "supplier_tax_id": "US-27-5501836",
+   "subtotal": "405.00",
+   "tax_total": "35.44",
+   "total": "440.44",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "INVOICE #MMD-50088"
+    },
+    {
+     "field": "document_date",
+     "quote": "Date 10/16/2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Your order: PO-6032"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Federal tax id US-27-5501836"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Merchandise         405.00"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.75%      35.44"
+    },
+    {
+     "field": "total",
+     "quote": "AMOUNT DUE USD      440.44"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MG-22-03",
+     "quantity": "300",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.35",
+     "line_amount": "405.00",
+     "quantity_rejected": "",
+     "quote": "1  MG-22-03   Isolation gown, universal    300  EA          1.35      405.00"
+    }
+   ]
+  },
+  "invoices/A06.txt": {
+   "document_type": "invoice",
+   "document_number": "MMD50071",
+   "document_date": "2026-10-22",
+   "po_number": "PO-6031",
+   "supplier_tax_id": "US-27-5501836",
+   "subtotal": "855.00",
+   "tax_total": "22.28",
+   "total": "877.28",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "INVOICE #MMD50071"
+    },
+    {
+     "field": "document_date",
+     "quote": "Date 10/22/2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Your order: PO-6031"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Federal tax id US-27-5501836"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Merchandise         855.00"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.25%      22.28"
+    },
+    {
+     "field": "total",
+     "quote": "AMOUNT DUE USD      877.28"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MC-11-50",
+     "quantity": "100",
+     "unit_code": "BX",
+     "pack_size": "50",
+     "unit_price": "4.75",
+     "line_amount": "475.00",
+     "quantity_rejected": "",
+     "quote": "1  MC-11-50   Surgical mask, ear loop,     100  BX/50       4.75      475.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MG-22-03",
+     "quantity": "200",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.35",
+     "line_amount": "270.00",
+     "quantity_rejected": "",
+     "quote": "2  MG-22-03   Isolation gown, universal    200  EA          1.35      270.00"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MP-33-07",
+     "quantity": "50",
+     "unit_code": "PK",
+     "pack_size": "10",
+     "unit_price": "2.20",
+     "line_amount": "110.00",
+     "quantity_rejected": "",
+     "quote": "3  MP-33-07   Gauze pad 4x4, sterile        50  PK/10       2.20      110.00"
+    }
+   ]
+  },
+  "invoices/A07.txt": {
+   "document_type": "invoice",
+   "document_number": "OP-22817",
+   "document_date": "2026-10-15",
+   "po_number": "PO-7002",
+   "supplier_tax_id": "US-52-9084417",
+   "subtotal": "1035.50",
+   "tax_total": "85.43",
+   "total": "1120.93",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Document: OP-22817"
+    },
+    {
+     "field": "document_date",
+     "quote": "Issued: 2026-10-15"
+    },
+    {
+     "field": "po_number",
+     "quote": "Purchase order ref.: PO-7002"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "VAT/Tax reg: US-52-9084417"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Net amount 1,035.50"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Tax 85.43"
+    },
+    {
+     "field": "total",
+     "quote": "Amount payable USD 1,120.93"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-BX12",
+     "quantity": "1000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.85",
+     "line_amount": "850.00",
+     "quantity_rejected": "",
+     "quote": "Item OP-BX12 | Corrugated box 12x12x12 | qty 1,000 EA | @ 0.85 | 850.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-TAPE",
+     "quantity": "72",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.50",
+     "line_amount": "108.00",
+     "quantity_rejected": "",
+     "quote": "Item OP-TAPE | Packing tape 48 mm clear | qty 72 EA | @ 1.50 | 108.00"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-FILL",
+     "quantity": "25",
+     "unit_code": "KG",
+     "pack_size": "",
+     "unit_price": "3.10",
+     "line_amount": "77.50",
+     "quantity_rejected": "",
+     "quote": "Item OP-FILL | Void fill paper | qty 25 KG | @ 3.10 | 77.50"
+    }
+   ]
+  },
+  "invoices/A08.txt": {
+   "document_type": "invoice",
+   "document_number": "OP-22903",
+   "document_date": "2026-10-21",
+   "po_number": "PO-7002",
+   "supplier_tax_id": "US-52-9084417",
+   "subtotal": "1035.50",
+   "tax_total": "85.43",
+   "total": "1120.93",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Document: OP-22903"
+    },
+    {
+     "field": "document_date",
+     "quote": "Issued: 2026-10-21"
+    },
+    {
+     "field": "po_number",
+     "quote": "Purchase order ref.: PO-7002"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "VAT/Tax reg: US-52-9084417"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Net amount 1,035.50"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Tax 85.43"
+    },
+    {
+     "field": "total",
+     "quote": "Amount payable USD 1,120.93"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-BX12",
+     "quantity": "1000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.85",
+     "line_amount": "850.00",
+     "quantity_rejected": "",
+     "quote": "Item OP-BX12 | Corrugated box 12x12x12 | qty 1,000 EA | @ 0.85 | 850.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-TAPE",
+     "quantity": "72",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.50",
+     "line_amount": "108.00",
+     "quantity_rejected": "",
+     "quote": "Item OP-TAPE | Packing tape 48 mm clear | qty 72 EA | @ 1.50 | 108.00"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-FILL",
+     "quantity": "25",
+     "unit_code": "KG",
+     "pack_size": "",
+     "unit_price": "3.10",
+     "line_amount": "77.50",
+     "quantity_rejected": "",
+     "quote": "Item OP-FILL | Void fill paper | qty 25 KG | @ 3.10 | 77.50"
+    }
+   ]
+  },
+  "invoices/A09.txt": {
+   "document_type": "invoice",
+   "document_number": "BWL-1060",
+   "document_date": "2026-10-18",
+   "po_number": "PO-4412",
+   "supplier_tax_id": "US-41-7730125",
+   "subtotal": "80.51",
+   "tax_total": "6.64",
+   "total": "87.15",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Invoice No: BWL-1060"
+    },
+    {
+     "field": "document_date",
+     "quote": "Invoice Date: Oct 18, 2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Customer PO: PO-4412"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "Tax ID: US-41-7730125"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Subtotal:        $80.51"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Sales tax 8.25%:    $6.64"
+    },
+    {
+     "field": "total",
+     "quote": "Total due:       $87.15"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "LAB-0330",
+     "supplier_part": "",
+     "quantity": "672",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.1198",
+     "line_amount": "80.51",
+     "quantity_rejected": "",
+     "quote": "1   LAB-0330   Pipette tips 200 uL, racked           672  EA       $0.1198     $80.51"
+    }
+   ]
+  },
+  "invoices/A10.txt": {
+   "document_type": "invoice",
+   "document_number": "OP-22950",
+   "document_date": "2026-10-23",
+   "po_number": "PO-9999",
+   "supplier_tax_id": "US-52-9084417",
+   "subtotal": "54.00",
+   "tax_total": "4.46",
+   "total": "58.46",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Document: OP-22950"
+    },
+    {
+     "field": "document_date",
+     "quote": "Issued: 2026-10-23"
+    },
+    {
+     "field": "po_number",
+     "quote": "Purchase order ref.: PO-9999"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "VAT/Tax reg: US-52-9084417"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Net amount 54.00"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Tax 4.46"
+    },
+    {
+     "field": "total",
+     "quote": "Amount payable USD 58.46"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-TAPE",
+     "quantity": "36",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.50",
+     "line_amount": "54.00",
+     "quantity_rejected": "",
+     "quote": "Item OP-TAPE | Packing tape 48 mm clear | qty 36 EA | @ 1.50 | 54.00"
+    }
+   ]
+  },
+  "invoices/A11.txt": {
+   "document_type": "invoice",
+   "document_number": "OP-22961",
+   "document_date": "2026-10-24",
+   "po_number": "PO-7003",
+   "supplier_tax_id": "US-52-9084471",
+   "subtotal": "54.00",
+   "tax_total": "4.46",
+   "total": "58.64",
+   "currency": "USD",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "Document: OP-22961"
+    },
+    {
+     "field": "document_date",
+     "quote": "Issued: 2026-10-24"
+    },
+    {
+     "field": "po_number",
+     "quote": "Purchase order ref.: PO-7003"
+    },
+    {
+     "field": "supplier_tax_id",
+     "quote": "VAT/Tax reg: US-52-9084471"
+    },
+    {
+     "field": "subtotal",
+     "quote": "Net amount 54.00"
+    },
+    {
+     "field": "tax_total",
+     "quote": "Tax 4.46"
+    },
+    {
+     "field": "total",
+     "quote": "Amount payable USD 58.64"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "OP-TAPE",
+     "quantity": "36",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "1.50",
+     "line_amount": "54.00",
+     "quantity_rejected": "",
+     "quote": "Item OP-TAPE | Packing tape 48 mm clear | qty 36 EA | @ 1.50 | 54.00"
+    }
+   ]
+  },
+  "receipts/DN-6031.txt": {
+   "document_type": "receipt",
+   "document_number": "DN-6031",
+   "document_date": "2026-10-11",
+   "po_number": "PO-6031",
+   "supplier_tax_id": "",
+   "subtotal": "",
+   "tax_total": "",
+   "total": "",
+   "currency": "",
+   "header_quotes": [
+    {
+     "field": "document_number",
+     "quote": "MARLOW MEDICAL DISPOSABLES - DELIVERY NOTE DN-6031"
+    },
+    {
+     "field": "document_date",
+     "quote": "Delivered: 11 Oct 2026"
+    },
+    {
+     "field": "po_number",
+     "quote": "Order: PO-6031"
+    }
+   ],
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MC-11-50",
+     "quantity": "100",
+     "unit_code": "BX",
+     "pack_size": "50",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "0",
+     "quote": "1     MC-11-50   Surgical mask, ear loop      100  BX/50        100        0"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MG-22-03",
+     "quantity": "200",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "20",
+     "quote": "2     MG-22-03   Isolation gown, univers      200  EA           200       20  torn packs"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "MP-33-07",
+     "quantity": "50",
+     "unit_code": "PK",
+     "pack_size": "10",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "0",
+     "quote": "3     MP-33-07   Gauze pad 4x4, sterile        50  PK/10         50        0"
+    }
+   ]
+  }
+ },
+ "quote_checks": {
+  "made": 284,
+  "failed": 0
+ },
+ "failed_checks": [],
+ "cost": {
+  "calls": 12,
+  "input_tokens": 30107,
+  "output_tokens": 7510,
+  "cost_usd": 0.270628,
+  "model_ms": 92673.2,
+  "estimated": false
+ },
+ "settings": {
+  "tax_rates": {
+   "STD": "0.0825",
+   "EXEMPT": "0"
+  },
+  "price_tolerance": "0.01",
+  "line_tolerance": "0.01",
+  "csv_number_format": "1,234.56",
+  "csv_date_format": "YYYY-MM-DD"
+ },
+ "score": {
+  "key_exceptions": 13,
+  "listed": 17,
+  "found": 13,
+  "false": 4,
+  "recall": 1.0,
+  "precision": 0.7647,
+  "typed_right": 13,
+  "typed_rate": 1.0,
+  "duplicates_found": 3,
+  "duplicates_in_key": 3,
+  "clear_right": 3,
+  "clear_in_key": 4,
+  "needs_review": 0,
+  "missed": [],
+  "false_listed": [
+   {
+    "kind": "unmatched_line",
+    "doc": "invoices/A07.txt",
+    "line_no": 1,
+    "values": {
+     "reason": "the item is not in the item list"
+    }
+   },
+   {
+    "kind": "unmatched_line",
+    "doc": "invoices/A07.txt",
+    "line_no": 2,
+    "values": {
+     "reason": "the item is not in the item list"
+    }
+   },
+   {
+    "kind": "unmatched_line",
+    "doc": "invoices/A07.txt",
+    "line_no": 3,
+    "values": {
+     "reason": "the item is not in the item list"
+    }
+   },
+   {
+    "kind": "unmatched_line",
+    "doc": "invoices/A11.txt",
+    "line_no": 1,
+    "values": {
+     "reason": "the item is not in the item list"
+    }
+   }
+  ],
+  "wrong_values": [],
+  "review_reasons": []
+ },
+ "reading_score": {
+  "fields": 351,
+  "right": 326,
+  "rate": 0.9288,
+  "wrong": [
+   {
+    "doc": "invoices/A01.txt",
+    "line_no": 1,
+    "field": "po_line",
+    "key": "1",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A01.txt",
+    "line_no": 2,
+    "field": "po_line",
+    "key": "2",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A01.txt",
+    "line_no": 3,
+    "field": "po_line",
+    "key": "3",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A02.txt",
+    "line_no": 1,
+    "field": "po_line",
+    "key": "1",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A02.txt",
+    "line_no": 2,
+    "field": "po_line",
+    "key": "2",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A03.txt",
+    "line_no": 1,
+    "field": "po_line",
+    "key": "1",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A03.txt",
+    "line_no": 2,
+    "field": "po_line",
+    "key": "2",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A03.txt",
+    "line_no": 3,
+    "field": "po_line",
+    "key": "3",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 1,
+    "field": "sku",
+    "key": "OP-BX12",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 1,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-BX12"
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 2,
+    "field": "sku",
+    "key": "OP-TAPE",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 2,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-TAPE"
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 3,
+    "field": "sku",
+    "key": "OP-FILL",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 3,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-FILL"
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 1,
+    "field": "sku",
+    "key": "OP-BX12",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 1,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-BX12"
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 2,
+    "field": "sku",
+    "key": "OP-TAPE",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 2,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-TAPE"
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 3,
+    "field": "sku",
+    "key": "OP-FILL",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 3,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-FILL"
+   },
+   {
+    "doc": "invoices/A09.txt",
+    "line_no": 1,
+    "field": "po_line",
+    "key": "1",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A10.txt",
+    "line_no": 1,
+    "field": "sku",
+    "key": "OP-TAPE",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A10.txt",
+    "line_no": 1,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-TAPE"
+   },
+   {
+    "doc": "invoices/A11.txt",
+    "line_no": 1,
+    "field": "sku",
+    "key": "OP-TAPE",
+    "read": ""
+   },
+   {
+    "doc": "invoices/A11.txt",
+    "line_no": 1,
+    "field": "supplier_part",
+    "key": "",
+    "read": "OP-TAPE"
+   }
+  ]
+ },
+ "model": {
+  "name": "claude-opus-5-5",
+  "effort": "medium",
+  "dry_run": false
+ }
+}

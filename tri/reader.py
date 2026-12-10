@@ -14,7 +14,7 @@ from .units import UNIT_CODES
 HEADER_FIELDS = ["document_number", "document_date", "po_number", "supplier_tax_id", "subtotal", "tax_total", "total"]
 LINE_FIELDS = ["po_line", "sku", "supplier_part", "quantity", "unit_code", "pack_size", "unit_price", "line_amount",
                "quantity_rejected", "quote"]
-PROMPT_VERSION = 1
+PROMPT_VERSION = 2
 
 _str = {"type": "string"}
 SCHEMA = {
@@ -50,7 +50,7 @@ Header:
 Lines: one entry per item line, in printed order. Never an entry for totals, notes, continuation text or page headers.
 - line_no: the printed line or position number; if none is printed, the position counting from 1.
 - po_line: the purchase order line number, only when printed in its own column or as "PO line N"; otherwise empty.
-- sku: the buyer's item number when printed in an item column. supplier_part: the supplier's own catalogue number when printed ("Cat. No.", "cat ..."). Copy as printed.
+- sku: the item number printed in an item column ("Item", "Item #", "Part No.", "Art.-Nr.", or "Item X" on the row), unless the page labels it as the supplier's catalogue number. supplier_part: only a number labelled as the supplier's catalogue number ("Cat. No.", "cat ..."). Copy as printed.
 - quantity: on an invoice, the quantity billed (a "Shipped" or billed column, never an "Ordered" column). On a receipt, the quantity delivered in this delivery (not ordered, not backordered), including any refused part.
 - quantity_rejected: receipts only: the part refused or rejected; "0" when the line shows none refused. Empty on invoices.
 - unit_code: the unit of that quantity, chosen from this list: {json.dumps(UNIT_CODES)}. OTHER when none fits.
