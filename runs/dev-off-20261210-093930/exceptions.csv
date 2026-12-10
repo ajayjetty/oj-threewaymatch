@@ -1,0 +1,17 @@
+invoice_or_document,line,kind,what,po,po_line,sources
+receipts/DN-6031.txt,,Needs a person,not read: the model is off,,,
+invoices_edi.csv@L5,1,Price differs,"line 1: $18.90/BX billed, $18.00/BX ordered; $3.60 on the line",PO-5120,1,invoices_edi.csv line 5 ; pos.csv line 8
+invoices_edi.csv@L6,1,Billed more than received,"line 1: 1,000 EA billed so far, 800 EA accepted; 200 EA over",PO-5121,1,invoices_edi.csv line 6 ; pos.csv line 11 ; receipts.csv line 10
+invoices_edi.csv@L7,1,Line does not add up,"line 1: $13.50 printed, quantity times price is $12.50",PO-5122,1,invoices_edi.csv line 7
+invoices_edi.csv@L7,2,Item not on the order,line 2: KF-N6 is not on PO-5122,PO-5122,,invoices_edi.csv line 8
+invoices/A01.txt,,Needs a person,not read: the model is off,,,
+invoices/A02.txt,,Needs a person,not read: the model is off,,,
+invoices/A03.txt,,Needs a person,not read: the model is off,,,
+invoices/A04.txt,,Needs a person,not read: the model is off,,,
+invoices/A05.txt,,Needs a person,not read: the model is off,,,
+invoices/A06.txt,,Needs a person,not read: the model is off,,,
+invoices/A07.txt,,Needs a person,not read: the model is off,,,
+invoices/A08.txt,,Needs a person,not read: the model is off,,,
+invoices/A09.txt,,Needs a person,not read: the model is off,,,
+invoices/A10.txt,,Needs a person,not read: the model is off,,,
+invoices/A11.txt,,Needs a person,not read: the model is off,,,

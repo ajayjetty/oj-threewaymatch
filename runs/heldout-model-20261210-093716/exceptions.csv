@@ -1,0 +1,17 @@
+invoice_or_document,line,kind,what,po,po_line,sources
+invoices_edi.csv@L5,1,Nothing received,"line 1: 12 EA billed, no receipt for the 12 EA ordered",PO-34051,1,invoices_edi.csv line 5 ; pos.csv line 18
+invoices_edi.csv@L6,1,Unit not on file,line 1: unit SP has no conversion on file,PO-34050,1,invoices_edi.csv line 6 ; pos.csv line 15
+invoices/B02.txt,2,Billed more than received,"line 2: 10 EA billed so far, 5 EA accepted; 5 EA over",PO-31002,2,invoices/B02.txt line 11 ; pos.csv line 6 ; receipts/RR-31002-A.txt line 5
+invoices/B05.txt,1,Price differs,"line 1: EUR 39.50/BX billed, EUR 38.90/BX ordered; EUR 1.20 on the line",PO-32010,2,invoices/B05.txt line 9 ; pos.csv line 8
+invoices/B08.txt,,Tax differs,"tax $27.84 printed, $0.00 at the rates on file; $27.84 more",PO-33100,,invoices/B08.txt line 18 ; invoices/B08.txt line 7
+invoices/B12.txt,,Tax differs,"tax $8.56 printed, $3.54 at the rates on file; $5.02 more",PO-35201,,invoices/B12.txt line 9 ; invoices/B12.txt line 7
+invoices/B06.txt,1,Billed more than received,"line 1: 20 EA billed so far, 16 EA accepted; 4 EA over",PO-32010,3,invoices/B06.txt line 9 ; pos.csv line 9 ; receipts.csv line 7
+invoices/B06.txt,1,Billed more than ordered,"line 1: 20 EA billed so far, 16 EA ordered; 4 EA over",PO-32010,3,invoices/B06.txt line 9 ; pos.csv line 9
+invoices_edi.csv@L7,,Supplier tax id differs,"tax id US196640358 printed, US196640385 on file for the PO's supplier",PO-34052,,invoices_edi.csv line 7 ; suppliers.csv line 5
+invoices_edi.csv@L7,,Totals do not add up,"total $10.03 printed, the figures add up to $10.30",PO-34052,,invoices_edi.csv line 7
+invoices/B03.txt,,Duplicate invoice,same as invoices/B01.txt,,,invoices/B03.txt line 2
+invoices/B13.txt,,Currency differs,"billed in USD, ordered in EUR; price and tax not checked",PO-32011,,invoices/B13.txt line 13
+invoices/B10.txt,,Possible duplicate,"same as invoices/B09.txt, under another number",,,invoices/B10.txt line 2 ; invoices/B10.txt line 19
+invoices/B14.txt,1,Line does not add up,"line 1: $88.08 printed, quantity times price is $88.80",PO-35202,1,invoices/B14.txt line 7
+invoices/B14.txt,2,Item not on the order,line 2: TFI-FLR is not on PO-35202,PO-35202,,invoices/B14.txt line 9
+invoices/B15.txt,,No matching purchase order,PO PO-33199 is not on file,PO-33199,,invoices/B15.txt line 3

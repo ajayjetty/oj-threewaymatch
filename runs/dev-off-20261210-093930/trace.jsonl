@@ -1,0 +1,30 @@
+{"ms": 0.7, "step": "read_csv", "folder": "dev", "csv_documents": 14, "pos": 10, "items": 13, "text_documents": 12, "rejected_rows": 0}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A01.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A02.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A03.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A04.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A05.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A06.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A07.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A08.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A09.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A10.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "invoices/A11.txt", "reader": "off"}
+{"ms": 0.8, "step": "read_text", "doc": "receipts/DN-6031.txt", "reader": "off"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L2", "line": 1, "po": "PO-4410", "po_line": 1, "accepted_base": "1000", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L2", "line": 2, "po": "PO-4410", "po_line": 2, "accepted_base": "1920", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L2", "line": 3, "po": "PO-4410", "po_line": 3, "accepted_base": "5", "unit": "KG"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L5", "line": 1, "po": "PO-4411", "po_line": 1, "accepted_base": "24", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L6", "line": 1, "po": "PO-5120", "po_line": 1, "accepted_base": "1200", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L6", "line": 2, "po": "PO-5120", "po_line": 2, "accepted_base": "2000", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L6", "line": 3, "po": "PO-5120", "po_line": 3, "accepted_base": "2000", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L9", "line": 1, "po": "PO-5120", "po_line": 1, "accepted_base": "800", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L10", "line": 1, "po": "PO-5121", "po_line": 1, "accepted_base": "800", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L11", "line": 1, "po": "PO-4412", "po_line": 1, "accepted_base": "672", "unit": "EA"}
+{"ms": 0.9, "step": "receipt_line", "doc": "receipts.csv@L12", "line": 1, "po": "PO-5122", "po_line": 1, "accepted_base": "1000", "unit": "EA"}
+{"ms": 1.0, "step": "receipt_line", "doc": "receipts.csv@L13", "line": 1, "po": "PO-6032", "po_line": 1, "accepted_base": "300", "unit": "EA"}
+{"ms": 1.0, "step": "receipt_line", "doc": "receipts.csv@L14", "line": 1, "po": "PO-7002", "po_line": 1, "accepted_base": "1000", "unit": "EA"}
+{"ms": 1.0, "step": "receipt_line", "doc": "receipts.csv@L14", "line": 2, "po": "PO-7002", "po_line": 2, "accepted_base": "72", "unit": "EA"}
+{"ms": 1.0, "step": "receipt_line", "doc": "receipts.csv@L14", "line": 3, "po": "PO-7002", "po_line": 3, "accepted_base": "25", "unit": "KG"}
+{"ms": 1.0, "step": "receipt_line", "doc": "receipts.csv@L17", "line": 1, "po": "PO-7003", "po_line": 1, "accepted_base": "36", "unit": "EA"}
+{"ms": 1.1, "step": "checks", "invoices": 15, "exceptions": 4, "needs_review": 12, "cost": {"calls": 0, "input_tokens": 0, "output_tokens": 0, "cost_usd": 0, "model_ms": 0, "estimated": false}}

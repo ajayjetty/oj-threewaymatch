@@ -94,4 +94,8 @@ The pass rule did not change.
 
 ## Results
 
-None yet.
+**2026-12-10, commit a0acdab, held-out set run once with Opus 5.5: PASSED.** Failures: none against the rule.
+Precision 1.00, recall 16 of 16, typed values 16 of 16, duplicates 2 of 2, 0 invented values used (0 of 365 quote
+checks failed), reading 434 of 441 (0.984), engine on the key's readings 1.00 on both sets, B1 recall 0.69, total
+cost $0.9078. The 7 reading misses are a fault in the held-out key (the Pinecrest "Line" column is the invoice line,
+not a PO line), found by this run and left counted. Full tables in `METRICS.md`.

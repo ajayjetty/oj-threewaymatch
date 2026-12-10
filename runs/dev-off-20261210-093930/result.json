@@ -1,0 +1,706 @@
+{
+ "invoices": [
+  {
+   "doc": "invoices_edi.csv@L2",
+   "number": "KF-88120",
+   "date": "2026-10-10",
+   "po": "PO-5120",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-M6-20",
+     "quantity": {
+      "value": "6",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1200",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "18.00",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "108.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": 2,
+     "sku": "KF-W6",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "2000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "6.25",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "25.00",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 3,
+     "po_line": 3,
+     "sku": "KF-N6",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "2000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "7.50",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "30.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "clear"
+  },
+  {
+   "doc": "invoices_edi.csv@L5",
+   "number": "KF-88174",
+   "date": "2026-10-17",
+   "po": "PO-5120",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-M6-20",
+     "quantity": {
+      "value": "4",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "800",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "18.90",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "75.60",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices_edi.csv@L6",
+   "number": "KF-88190",
+   "date": "2026-10-20",
+   "po": "PO-5121",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-M6-20",
+     "quantity": {
+      "value": "5",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "18.00",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "90.00",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices_edi.csv@L7",
+   "number": "KF-88201",
+   "date": "2026-10-24",
+   "po": "PO-5122",
+   "supplier": "S02",
+   "currency": "USD",
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": 1,
+     "sku": "KF-W6",
+     "quantity": {
+      "value": "2",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "1000",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "6.25",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "13.50",
+      "currency": "USD"
+     }
+    },
+    {
+     "line_no": 2,
+     "po_line": null,
+     "sku": "KF-N6",
+     "quantity": {
+      "value": "1",
+      "unit": "BX"
+     },
+     "base_quantity": {
+      "value": "500",
+      "unit": "EA"
+     },
+     "unit_price": {
+      "amount": "7.50",
+      "currency": "USD",
+      "per": "BX"
+     },
+     "line_amount": {
+      "amount": "7.50",
+      "currency": "USD"
+     }
+    }
+   ],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A01.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A02.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A03.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A04.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A05.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A06.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A07.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A08.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A09.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A10.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  },
+  {
+   "doc": "invoices/A11.txt",
+   "number": null,
+   "date": null,
+   "po": null,
+   "supplier": null,
+   "currency": null,
+   "lines": [],
+   "status": "review"
+  }
+ ],
+ "exceptions": [
+  {
+   "kind": "needs_review",
+   "doc": "receipts/DN-6031.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "price_mismatch",
+   "doc": "invoices_edi.csv@L5",
+   "line_no": 1,
+   "po": "PO-5120",
+   "po_line": 1,
+   "values": {
+    "po_unit_price": {
+     "amount": "18.00",
+     "currency": "USD",
+     "per": "BX"
+    },
+    "invoice_unit_price": {
+     "amount": "18.9",
+     "currency": "USD",
+     "per": "BX"
+    },
+    "expected": {
+     "amount": "72.00",
+     "currency": "USD"
+    },
+    "invoiced": {
+     "amount": "75.60",
+     "currency": "USD"
+    },
+    "difference": {
+     "amount": "3.60",
+     "currency": "USD"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 5
+    },
+    {
+     "file": "pos.csv",
+     "line": 8
+    }
+   ]
+  },
+  {
+   "kind": "quantity_over_received",
+   "doc": "invoices_edi.csv@L6",
+   "line_no": 1,
+   "po": "PO-5121",
+   "po_line": 1,
+   "values": {
+    "invoiced_so_far": {
+     "value": "1000",
+     "unit": "EA"
+    },
+    "accepted": {
+     "value": "800",
+     "unit": "EA"
+    },
+    "excess": {
+     "value": "200",
+     "unit": "EA"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 6
+    },
+    {
+     "file": "pos.csv",
+     "line": 11
+    },
+    {
+     "file": "receipts.csv",
+     "line": 10
+    }
+   ]
+  },
+  {
+   "kind": "line_arithmetic",
+   "doc": "invoices_edi.csv@L7",
+   "line_no": 1,
+   "po": "PO-5122",
+   "po_line": 1,
+   "values": {
+    "printed": {
+     "amount": "13.50",
+     "currency": "USD"
+    },
+    "computed": {
+     "amount": "12.50",
+     "currency": "USD"
+    },
+    "difference": {
+     "amount": "1.00",
+     "currency": "USD"
+    }
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 7
+    }
+   ]
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices_edi.csv@L7",
+   "line_no": 2,
+   "po": "PO-5122",
+   "po_line": null,
+   "values": {
+    "reason": "KF-N6 is not on PO-5122"
+   },
+   "sources": [
+    {
+     "file": "invoices_edi.csv",
+     "line": 8
+    }
+   ]
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A01.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A02.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A03.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A04.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A05.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A06.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A07.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A08.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A09.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A10.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  },
+  {
+   "kind": "needs_review",
+   "doc": "invoices/A11.txt",
+   "line_no": 0,
+   "po": null,
+   "po_line": null,
+   "values": {},
+   "sources": [],
+   "reason": "not read: the model is off"
+  }
+ ],
+ "set": "dev",
+ "mode": "off",
+ "readings": {},
+ "quote_checks": {
+  "made": 0,
+  "failed": 0
+ },
+ "failed_checks": [],
+ "cost": {
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "cost_usd": 0,
+  "model_ms": 0,
+  "estimated": false
+ },
+ "settings": {
+  "tax_rates": {
+   "STD": "0.0825",
+   "EXEMPT": "0"
+  },
+  "price_tolerance": "0.01",
+  "line_tolerance": "0.01",
+  "csv_number_format": "1,234.56",
+  "csv_date_format": "YYYY-MM-DD"
+ },
+ "score": {
+  "key_exceptions": 13,
+  "listed": 4,
+  "found": 4,
+  "false": 0,
+  "recall": 0.3077,
+  "precision": 1.0,
+  "typed_right": 4,
+  "typed_rate": 1.0,
+  "duplicates_found": 0,
+  "duplicates_in_key": 3,
+  "clear_right": 1,
+  "clear_in_key": 4,
+  "needs_review": 12,
+  "missed": [
+   {
+    "kind": "missing_receipt",
+    "doc": "invoices/A02.txt",
+    "line_no": 2
+   },
+   {
+    "kind": "duplicate_invoice",
+    "doc": "invoices/A03.txt",
+    "line_no": 0
+   },
+   {
+    "kind": "quantity_over_received",
+    "doc": "invoices/A04.txt",
+    "line_no": 2
+   },
+   {
+    "kind": "tax_mismatch",
+    "doc": "invoices/A05.txt",
+    "line_no": 0
+   },
+   {
+    "kind": "duplicate_invoice",
+    "doc": "invoices/A06.txt",
+    "line_no": 0
+   },
+   {
+    "kind": "possible_duplicate",
+    "doc": "invoices/A08.txt",
+    "line_no": 0
+   },
+   {
+    "kind": "no_po",
+    "doc": "invoices/A10.txt",
+    "line_no": 0
+   },
+   {
+    "kind": "supplier_mismatch",
+    "doc": "invoices/A11.txt",
+    "line_no": 0
+   },
+   {
+    "kind": "total_arithmetic",
+    "doc": "invoices/A11.txt",
+    "line_no": 0
+   }
+  ],
+  "false_listed": [],
+  "wrong_values": [],
+  "review_reasons": [
+   {
+    "doc": "receipts/DN-6031.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A01.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A02.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A03.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A04.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A05.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A06.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A07.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A08.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A09.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A10.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   },
+   {
+    "doc": "invoices/A11.txt",
+    "line_no": 0,
+    "reason": "not read: the model is off"
+   }
+  ]
+ },
+ "model": null
+}

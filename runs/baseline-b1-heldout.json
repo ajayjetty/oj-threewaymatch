@@ -1,0 +1,9 @@
+{
+ "invoices_flagged": 11,
+ "flagged_with_a_key_mismatch": 8,
+ "clear_flagged": 3,
+ "recall": 0.6875,
+ "invoice_precision": 0.7273,
+ "duplicates_found": 0,
+ "kinds_and_lines_named": 0
+}

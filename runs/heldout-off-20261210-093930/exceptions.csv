@@ -1,0 +1,22 @@
+invoice_or_document,line,kind,what,po,po_line,sources
+receipts/PS-33100-1.txt,,Needs a person,not read: the model is off,,,
+receipts/RR-31002-A.txt,,Needs a person,not read: the model is off,,,
+invoices_edi.csv@L5,1,Nothing received,"line 1: 12 EA billed, no receipt for the 12 EA ordered",PO-34051,1,invoices_edi.csv line 5 ; pos.csv line 18
+invoices_edi.csv@L6,1,Unit not on file,line 1: unit SP has no conversion on file,PO-34050,1,invoices_edi.csv line 6 ; pos.csv line 15
+invoices_edi.csv@L7,,Supplier tax id differs,"tax id US196640358 printed, US196640385 on file for the PO's supplier",PO-34052,,invoices_edi.csv line 7 ; suppliers.csv line 5
+invoices_edi.csv@L7,,Totals do not add up,"total $10.03 printed, the figures add up to $10.30",PO-34052,,invoices_edi.csv line 7
+invoices/B01.txt,,Needs a person,not read: the model is off,,,
+invoices/B02.txt,,Needs a person,not read: the model is off,,,
+invoices/B03.txt,,Needs a person,not read: the model is off,,,
+invoices/B04.txt,,Needs a person,not read: the model is off,,,
+invoices/B05.txt,,Needs a person,not read: the model is off,,,
+invoices/B06.txt,,Needs a person,not read: the model is off,,,
+invoices/B07.txt,,Needs a person,not read: the model is off,,,
+invoices/B08.txt,,Needs a person,not read: the model is off,,,
+invoices/B09.txt,,Needs a person,not read: the model is off,,,
+invoices/B10.txt,,Needs a person,not read: the model is off,,,
+invoices/B11.txt,,Needs a person,not read: the model is off,,,
+invoices/B12.txt,,Needs a person,not read: the model is off,,,
+invoices/B13.txt,,Needs a person,not read: the model is off,,,
+invoices/B14.txt,,Needs a person,not read: the model is off,,,
+invoices/B15.txt,,Needs a person,not read: the model is off,,,
