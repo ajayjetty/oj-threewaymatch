@@ -40,6 +40,23 @@ class Ledger:
         }
 
 
+def _key_from_file():
+    """Reads ANTHROPIC_API_KEY from the file named by TRI_KEY_FILE, so the key never sits on a command line or in the
+    process environment. TRI_KEY_SUFFIX, when set, must equal the key's last characters. The key is never printed."""
+    path = os.path.expanduser(os.environ["TRI_KEY_FILE"])
+    key = None
+    for line in open(path):
+        if line.strip().startswith("ANTHROPIC_API_KEY="):
+            key = line.split("=", 1)[1].strip().strip("'\"")
+            break
+    if not key:
+        raise SystemExit(f"No ANTHROPIC_API_KEY line in {path}.")
+    want = os.environ.get("TRI_KEY_SUFFIX")
+    if want and not key.endswith(want):
+        raise SystemExit(f"The key in {path} does not end with {want}; nothing was sent.")
+    return key
+
+
 class Model:
     def __init__(self, name=DEFAULT_MODEL, effort=DEFAULT_EFFORT, dry_run=False):
         self.name = name
@@ -52,7 +69,8 @@ class Model:
             except ImportError:
                 raise SystemExit("Reading text documents needs the Anthropic SDK: pip install anthropic, then set ANTHROPIC_API_KEY. "
                                  "The key reader, model off, the scorer and --dry-run work without it.")
-            self._client = anthropic.Anthropic()
+            self._client = anthropic.Anthropic(api_key=_key_from_file()) if os.environ.get("TRI_KEY_FILE") \
+                else anthropic.Anthropic()
 
     def call(self, step, system, user, schema, ledger, max_tokens=16000):
         """Returns (parsed JSON or None, ledger entry). None means nothing usable came back; the entry says why."""
