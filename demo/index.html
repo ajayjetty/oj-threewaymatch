@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three-way match</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1c1c1a;--mut:#6b6b66;--line:#e2e1dc;--card:#fff;--ok:#1f7a4d;--warn:#a5520f}
+@media (prefers-color-scheme:dark){:root{--bg:#161615;--fg:#ecebe6;--mut:#a09f99;--line:#33322f;--card:#1f1f1d;--ok:#5fc08f;--warn:#e59a55}}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,sans-serif}
+main{max-width:980px;margin:0 auto;padding:20px 16px}
+h1{font-size:22px;margin:0 0 4px}p.sub{color:var(--mut);margin:0 0 16px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+select,button{font:inherit;padding:6px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+button{cursor:pointer}button.primary{background:var(--fg);color:var(--bg)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ok{color:var(--ok);font-weight:600}.rv{color:var(--warn);font-weight:600}
+ul{margin:6px 0 0;padding-left:18px}li{margin:4px 0}.src{color:var(--mut);font-size:13px;word-break:break-word}
+pre{white-space:pre-wrap;font-size:12px;background:var(--bg);padding:8px;border-radius:6px;overflow-x:auto}
+details summary{cursor:pointer;color:var(--mut)}
+</style></head><body><main>
+<h1>Invoice, order and receipt match</h1>
+<p class="sub">Made-up suppliers and documents. Nothing is paid or approved here: each invoice is either clear for a person to approve, or its mismatches are listed for a person to review.</p>
+<div class="bar">
+<select id="set"><option value="dev">Development set</option><option value="heldout">Held-out set</option></select>
+<select id="reader"><option value="key">Documents read from the answer key</option><option value="saved">Documents as the model read them (saved run)</option><option value="off">Model off: only spreadsheet files</option></select>
+<button class="primary" id="go">Match</button>
+</div>
+<div id="score" class="sub"></div>
+<div id="out"></div>
+<details><summary>The documents in this set</summary><div id="docs"></div></details>
+</main>
+<script>
+let sets=[];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function showDocs(){const s=sets.find(x=>x.set===$("set").value);if(!s)return;
+ $("docs").innerHTML=Object.entries({...s.documents,...s.csv}).map(([n,t])=>`<h3>${esc(n)}</h3><pre>${esc(t)}</pre>`).join("");}
+fetch("/api/sets").then(r=>r.json()).then(j=>{sets=j;showDocs();});
+$("set").onchange=showDocs;
+$("go").onclick=async()=>{
+ $("out").textContent="Matching...";$("score").textContent="";
+ const r=await fetch("/api/run",{method:"POST",body:JSON.stringify({set:$("set").value,reader:$("reader").value})}).then(r=>r.json());
+ if(r.error){$("out").textContent=r.error;return;}
+ const s=r.score;
+ if(s)$("score").textContent=`Against the answer key: ${s.found} of ${s.key_exceptions} mismatches found, ${s.false} listed wrongly, ${s.clear_right} of ${s.clear_in_key} clean invoices clear, ${s.needs_review} left for a person.`;
+ const item=i=>`<li><b>${esc(i.what)}:</b> ${esc(i.text)}<div class="src">${i.sources.map(esc).join("<br>")}</div></li>`;
+ $("out").innerHTML=r.invoices.map(v=>`<div class="card"><div class="head"><span>${esc(v.number||"number not read")}, PO ${esc(v.po||"not printed")} <span class="src">${esc(v.doc)}</span></span><span class="${v.items.length?"rv":"ok"}">${esc(v.status)}</span></div>${v.items.length?`<ul>${v.items.map(item).join("")}</ul>`:""}</div>`).join("")
+  +(r.other.length?`<div class="card"><b>Other documents</b><ul>${r.other.map(o=>o.items.map(i=>`<li>${esc(o.doc)}: ${esc(i.text)}</li>`).join("")).join("")}</ul></div>`:"");
+};
+</script></body></html>

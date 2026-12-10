@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=40.8"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oj-threewaymatch"
+version = "0.1.0"
+description = "Matches supplier invoices to purchase orders and goods receipts as typed lines, and lists every mismatch with its source lines for a person to review. Pays and approves nothing."
+requires-python = ">=3.9"
+license = {text = "MIT"}
+optional-dependencies = {model = ["anthropic"]}
+
+[project.scripts]
+tri = "tri.cli:main"
+
+[tool.setuptools]
+packages = ["tri"]
