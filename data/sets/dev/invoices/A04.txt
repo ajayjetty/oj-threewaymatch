@@ -1,0 +1,16 @@
+Marlow Medical Disposables  |  SPECIMEN, made-up test document
+77 Tidewater Ave, Port Selkirk, NC 27999
+Federal tax id US-27-5501836
+INVOICE #MMD-50071      Date 10/13/2026
+Ship to: Northfield Assembly Co.     Your order: PO-6031
+------------------------------------------------------------------------------
+#  Cat. No.   Description                  Qty  Unit       Price        Ext.
+1  MC-11-50   Surgical mask, ear loop,     100  BX/50       4.75      475.00
+              level 2, blue
+2  MG-22-03   Isolation gown, universal    200  EA          1.35      270.00
+3  MP-33-07   Gauze pad 4x4, sterile        50  PK/10       2.20      110.00
+------------------------------------------------------------------------------
+                                            Merchandise         855.00
+                                            Sales tax 8.25%      22.28
+                                            AMOUNT DUE USD      877.28
+Please reference the invoice number with payment. Thank you for your business.

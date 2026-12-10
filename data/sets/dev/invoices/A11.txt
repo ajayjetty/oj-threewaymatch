@@ -1,0 +1,14 @@
+OSTRANDER PACKAGING CO. - invoice (SPECIMEN, made-up test document)
+VAT/Tax reg: US-52-9084471
+Document: OP-22961
+Issued: 2026-10-24
+Purchase order ref.: PO-7003
+Currency: USD
+Customer: Northfield Assembly Co.
+
+Item OP-TAPE | Packing tape 48 mm clear | qty 36 EA | @ 1.50 | 54.00
+
+Net amount 54.00
+Tax 4.46
+Amount payable USD 58.64
+Goods remain our property until paid in full.

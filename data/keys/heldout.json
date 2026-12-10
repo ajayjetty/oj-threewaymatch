@@ -1,0 +1,974 @@
+{
+ "set": "heldout",
+ "readings": {
+  "receipts/RR-31002-A.txt": {
+   "document_type": "receipt",
+   "document_number": "RR-31002-A",
+   "document_date": "2026-11-13",
+   "po_number": "PO-31002",
+   "supplier_tax_id": "",
+   "currency": "",
+   "subtotal": "",
+   "tax_total": "",
+   "total": "",
+   "header_quotes": {
+    "document_number": "Report no: RR-31002-A",
+    "document_date": "Date received: 13 Nov 2026",
+    "po_number": "PO: PO-31002"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "",
+     "supplier_part": "",
+     "quantity": "4",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "0",
+     "quote": "PO line 1  pressure gauges 0-100psi  qty 4 ea    all OK"
+    },
+    {
+     "line_no": 2,
+     "po_line": "2",
+     "sku": "",
+     "supplier_part": "",
+     "quantity": "2",
+     "unit_code": "PK",
+     "pack_size": "",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "1",
+     "quote": "PO line 2  thermocouple type K       qty 2 pk    1 pk REJECTED (wrong probe length), returned"
+    }
+   ]
+  },
+  "receipts/PS-33100-1.txt": {
+   "document_type": "receipt",
+   "document_number": "PS-33100-1",
+   "document_date": "2026-11-08",
+   "po_number": "PO-33100",
+   "supplier_tax_id": "",
+   "currency": "",
+   "subtotal": "",
+   "tax_total": "",
+   "total": "",
+   "header_quotes": {
+    "document_number": "PACKING SLIP PS-33100-1",
+    "document_date": "Delivered 8 Nov 2026",
+    "po_number": "Customer PO PO-33100"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "PHS-SYR-10",
+     "supplier_part": "",
+     "quantity": "6",
+     "unit_code": "CS",
+     "pack_size": "",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "0",
+     "quote": "PHS-SYR-10  Syringe 10 mL luer lock           10              6          4  CS"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "PHS-GLV-M",
+     "supplier_part": "",
+     "quantity": "40",
+     "unit_code": "BX",
+     "pack_size": "",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "0",
+     "quote": "PHS-GLV-M   Exam glove nitrile, medium        40             40          0  BX"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "PHS-WIPE",
+     "supplier_part": "",
+     "quantity": "4",
+     "unit_code": "CS",
+     "pack_size": "",
+     "unit_price": "",
+     "line_amount": "",
+     "quantity_rejected": "0",
+     "quote": "PHS-WIPE    Disinfectant wipes, 160 cou        4              4          0  CS"
+    }
+   ]
+  },
+  "invoices/B01.txt": {
+   "document_type": "invoice",
+   "document_number": "CVI-20931",
+   "document_date": "2026-11-07",
+   "po_number": "PO-31001",
+   "supplier_tax_id": "US-63-4418207",
+   "currency": "USD",
+   "subtotal": "1644.50",
+   "tax_total": "119.23",
+   "total": "1763.73",
+   "header_quotes": {
+    "document_number": "Number:  CVI-20931",
+    "document_date": "Date:    November 7, 2026",
+    "po_number": "Your PO: PO-31001",
+    "supplier_tax_id": "EIN US-63-4418207",
+    "subtotal": "Merchandise     1,644.50",
+    "tax_total": "Sales tax         119.23",
+    "total": "Invoice total   1,763.73  USD"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "CVI-PG-100",
+     "supplier_part": "",
+     "quantity": "12",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "86.50",
+     "line_amount": "1038.00",
+     "quantity_rejected": "",
+     "quote": "1   1      CVI-PG-100     12  EA        86.50   1,038.00   Pressure gauge, 0-100 psi,"
+    },
+    {
+     "line_no": 2,
+     "po_line": "2",
+     "sku": "CVI-TC-K",
+     "supplier_part": "",
+     "quantity": "30",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "8.55",
+     "line_amount": "256.50",
+     "quantity_rejected": "",
+     "quote": "2   2      CVI-TC-K       30  EA         8.55     256.50   Thermocouple type K, 6in stainless probe"
+    },
+    {
+     "line_no": 3,
+     "po_line": "3",
+     "sku": "CVI-CAL",
+     "supplier_part": "",
+     "quantity": "1",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "350.00",
+     "line_amount": "350.00",
+     "quantity_rejected": "",
+     "quote": "3   3      CVI-CAL         1  EA       350.00     350.00   On-site calibration, per visit"
+    }
+   ]
+  },
+  "invoices/B02.txt": {
+   "document_type": "invoice",
+   "document_number": "CVI-20958",
+   "document_date": "2026-11-14",
+   "po_number": "PO-31002",
+   "supplier_tax_id": "US-63-4418207",
+   "currency": "USD",
+   "subtotal": "431.50",
+   "tax_total": "31.28",
+   "total": "462.78",
+   "header_quotes": {
+    "document_number": "Number:  CVI-20958",
+    "document_date": "Date:    November 14, 2026",
+    "po_number": "Your PO: PO-31002",
+    "supplier_tax_id": "EIN US-63-4418207",
+    "subtotal": "Merchandise       431.50",
+    "tax_total": "Sales tax          31.28",
+    "total": "Invoice total     462.78  USD"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "CVI-PG-100",
+     "supplier_part": "",
+     "quantity": "4",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "86.50",
+     "line_amount": "346.00",
+     "quantity_rejected": "",
+     "quote": "1   1      CVI-PG-100      4  EA        86.50     346.00   Pressure gauge, 0-100 psi,"
+    },
+    {
+     "line_no": 2,
+     "po_line": "2",
+     "sku": "CVI-TC-K",
+     "supplier_part": "",
+     "quantity": "2",
+     "unit_code": "PK",
+     "pack_size": "",
+     "unit_price": "42.75",
+     "line_amount": "85.50",
+     "quantity_rejected": "",
+     "quote": "2   2      CVI-TC-K        2  PK        42.75      85.50   Thermocouple type K, 6in stainless probe"
+    }
+   ]
+  },
+  "invoices/B03.txt": {
+   "document_type": "invoice",
+   "document_number": "CVI 20931",
+   "document_date": "2026-11-21",
+   "po_number": "PO-31001",
+   "supplier_tax_id": "US-63-4418207",
+   "currency": "USD",
+   "subtotal": "1644.50",
+   "tax_total": "119.23",
+   "total": "1763.73",
+   "header_quotes": {
+    "document_number": "Number:  CVI 20931",
+    "document_date": "Date:    November 21, 2026",
+    "po_number": "Your PO: PO-31001",
+    "supplier_tax_id": "EIN US-63-4418207",
+    "subtotal": "Merchandise     1,644.50",
+    "tax_total": "Sales tax         119.23",
+    "total": "Invoice total   1,763.73  USD"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "CVI-PG-100",
+     "supplier_part": "",
+     "quantity": "12",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "86.50",
+     "line_amount": "1038.00",
+     "quantity_rejected": "",
+     "quote": "1   1      CVI-PG-100     12  EA        86.50   1,038.00   Pressure gauge, 0-100 psi,"
+    },
+    {
+     "line_no": 2,
+     "po_line": "2",
+     "sku": "CVI-TC-K",
+     "supplier_part": "",
+     "quantity": "30",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "8.55",
+     "line_amount": "256.50",
+     "quantity_rejected": "",
+     "quote": "2   2      CVI-TC-K       30  EA         8.55     256.50   Thermocouple type K, 6in stainless probe"
+    },
+    {
+     "line_no": 3,
+     "po_line": "3",
+     "sku": "CVI-CAL",
+     "supplier_part": "",
+     "quantity": "1",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "350.00",
+     "line_amount": "350.00",
+     "quantity_rejected": "",
+     "quote": "3   3      CVI-CAL         1  EA       350.00     350.00   On-site calibration, per visit"
+    }
+   ]
+  },
+  "invoices/B04.txt": {
+   "document_type": "invoice",
+   "document_number": "VB-2026-0418",
+   "document_date": "2026-11-08",
+   "po_number": "PO-32010",
+   "supplier_tax_id": "DE-284711936",
+   "currency": "EUR",
+   "subtotal": "1973.50",
+   "tax_total": "143.08",
+   "total": "2116.58",
+   "header_quotes": {
+    "document_number": "RECHNUNG / INVOICE  Nr. VB-2026-0418",
+    "document_date": "Datum / Date: 08.11.2026 (TT.MM.JJJJ)",
+    "po_number": "Ihre Bestellung / Your order: PO-32010",
+    "supplier_tax_id": "USt-IdNr./VAT No.: DE-284711936",
+    "subtotal": "Nettobetrag / Net: 1.973,50",
+    "tax_total": "MwSt / VAT 7,25 %: 143,08",
+    "total": "Gesamtbetrag / Total EUR: 2.116,58"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "VB-GM-40",
+     "supplier_part": "",
+     "quantity": "8",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "212.40",
+     "line_amount": "1699.20",
+     "quantity_rejected": "",
+     "quote": "1    | VB-GM-40     | Getriebemotor 40 W           | 8     | ST     |   212,40 | 1.699,20"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "VB-BR-6204",
+     "supplier_part": "",
+     "quantity": "3",
+     "unit_code": "BX",
+     "pack_size": "10",
+     "unit_price": "38.90",
+     "line_amount": "116.70",
+     "quantity_rejected": "",
+     "quote": "2    | VB-BR-6204   | Rillenkugellager 6204 2RS    | 3     | KT/10  |    38,90 | 116,70"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "VB-CPL-12",
+     "supplier_part": "",
+     "quantity": "16",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "9.85",
+     "line_amount": "157.60",
+     "quantity_rejected": "",
+     "quote": "3    | VB-CPL-12    | Kupplung 12 mm Alu           | 16    | ST     |     9,85 | 157,60"
+    }
+   ]
+  },
+  "invoices/B05.txt": {
+   "document_type": "invoice",
+   "document_number": "VB-2026-0457",
+   "document_date": "2026-11-15",
+   "po_number": "PO-32010",
+   "supplier_tax_id": "DE-284711936",
+   "currency": "EUR",
+   "subtotal": "79.00",
+   "tax_total": "5.73",
+   "total": "84.73",
+   "header_quotes": {
+    "document_number": "RECHNUNG / INVOICE  Nr. VB-2026-0457",
+    "document_date": "Datum / Date: 15.11.2026 (TT.MM.JJJJ)",
+    "po_number": "Ihre Bestellung / Your order: PO-32010",
+    "supplier_tax_id": "USt-IdNr./VAT No.: DE-284711936",
+    "subtotal": "Nettobetrag / Net: 79,00",
+    "tax_total": "MwSt / VAT 7,25 %: 5,73",
+    "total": "Gesamtbetrag / Total EUR: 84,73"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "VB-BR-6204",
+     "supplier_part": "",
+     "quantity": "20",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "3.95",
+     "line_amount": "79.00",
+     "quantity_rejected": "",
+     "quote": "1    | VB-BR-6204   | Rillenkugellager 6204 2RS    | 20    | ST     |     3,95 | 79,00"
+    }
+   ]
+  },
+  "invoices/B06.txt": {
+   "document_type": "invoice",
+   "document_number": "VB-2026-0466",
+   "document_date": "2026-11-20",
+   "po_number": "PO-32010",
+   "supplier_tax_id": "DE-284711936",
+   "currency": "EUR",
+   "subtotal": "39.40",
+   "tax_total": "2.86",
+   "total": "42.26",
+   "header_quotes": {
+    "document_number": "RECHNUNG / INVOICE  Nr. VB-2026-0466",
+    "document_date": "Datum / Date: 20.11.2026 (TT.MM.JJJJ)",
+    "po_number": "Ihre Bestellung / Your order: PO-32010",
+    "supplier_tax_id": "USt-IdNr./VAT No.: DE-284711936",
+    "subtotal": "Nettobetrag / Net: 39,40",
+    "tax_total": "MwSt / VAT 7,25 %: 2,86",
+    "total": "Gesamtbetrag / Total EUR: 42,26"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "VB-CPL-12",
+     "supplier_part": "",
+     "quantity": "4",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "9.85",
+     "line_amount": "39.40",
+     "quantity_rejected": "",
+     "quote": "1    | VB-CPL-12    | Kupplung 12 mm Alu           | 4     | ST     |     9,85 | 39,40"
+    }
+   ]
+  },
+  "invoices/B07.txt": {
+   "document_type": "invoice",
+   "document_number": "PHS-INV-778104",
+   "document_date": "2026-11-09",
+   "po_number": "PO-33100",
+   "supplier_tax_id": "US-81-3302957",
+   "currency": "USD",
+   "subtotal": "1114.00",
+   "tax_total": "18.27",
+   "total": "1132.27",
+   "header_quotes": {
+    "document_number": "Invoice PHS-INV-778104",
+    "document_date": "Invoice date 9 Nov 2026",
+    "po_number": "Customer PO PO-33100",
+    "supplier_tax_id": "Tax reg US-81-3302957",
+    "subtotal": "Subtotal 1,114.00",
+    "tax_total": "Tax (exempt items 0%, others 7.25%) 18.27",
+    "total": "Balance due USD 1,132.27"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "PHS-SYR-10",
+     "supplier_part": "",
+     "quantity": "6000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0960",
+     "line_amount": "576.00",
+     "quantity_rejected": "",
+     "quote": "1    PHS-SYR-10  Syringe 10 mL luer lock         10,000    6,000  EA     0.0960     576.00"
+    },
+    {
+     "line_no": 2,
+     "po_line": "2",
+     "sku": "PHS-GLV-M",
+     "supplier_part": "",
+     "quantity": "4000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0715",
+     "line_amount": "286.00",
+     "quantity_rejected": "",
+     "quote": "2    PHS-GLV-M   Exam glove nitrile, medium       4,000    4,000  EA     0.0715     286.00"
+    },
+    {
+     "line_no": 3,
+     "po_line": "3",
+     "sku": "PHS-WIPE",
+     "supplier_part": "",
+     "quantity": "48",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "5.2500",
+     "line_amount": "252.00",
+     "quantity_rejected": "",
+     "quote": "3    PHS-WIPE    Disinfectant wipes, 160 count       48       48  EA     5.2500     252.00"
+    }
+   ]
+  },
+  "invoices/B08.txt": {
+   "document_type": "invoice",
+   "document_number": "PHS-INV-778190",
+   "document_date": "2026-11-16",
+   "po_number": "PO-33100",
+   "supplier_tax_id": "US-81-3302957",
+   "currency": "USD",
+   "subtotal": "384.00",
+   "tax_total": "27.84",
+   "total": "411.84",
+   "header_quotes": {
+    "document_number": "Invoice PHS-INV-778190",
+    "document_date": "Invoice date 16 Nov 2026",
+    "po_number": "Customer PO PO-33100",
+    "supplier_tax_id": "Tax reg US-81-3302957",
+    "subtotal": "Subtotal 384.00",
+    "tax_total": "Tax (exempt items 0%, others 7.25%) 27.84",
+    "total": "Balance due USD 411.84"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "PHS-SYR-10",
+     "supplier_part": "",
+     "quantity": "4000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0960",
+     "line_amount": "384.00",
+     "quantity_rejected": "",
+     "quote": "1    PHS-SYR-10  Syringe 10 mL luer lock         10,000    4,000  EA     0.0960     384.00"
+    }
+   ]
+  },
+  "invoices/B09.txt": {
+   "document_type": "invoice",
+   "document_number": "PHS-INV-778215",
+   "document_date": "2026-11-18",
+   "po_number": "PO-33101",
+   "supplier_tax_id": "US-81-3302957",
+   "currency": "USD",
+   "subtotal": "143.00",
+   "tax_total": "0.00",
+   "total": "143.00",
+   "header_quotes": {
+    "document_number": "Invoice PHS-INV-778215",
+    "document_date": "Invoice date 18 Nov 2026",
+    "po_number": "Customer PO PO-33101",
+    "supplier_tax_id": "Tax reg US-81-3302957",
+    "subtotal": "Subtotal 143.00",
+    "tax_total": "Tax (exempt items 0%, others 7.25%) 0.00",
+    "total": "Balance due USD 143.00"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "PHS-GLV-M",
+     "supplier_part": "",
+     "quantity": "2000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0715",
+     "line_amount": "143.00",
+     "quantity_rejected": "",
+     "quote": "1    PHS-GLV-M   Exam glove nitrile, medium       2,000    2,000  EA     0.0715     143.00"
+    }
+   ]
+  },
+  "invoices/B10.txt": {
+   "document_type": "invoice",
+   "document_number": "PHS-INV-778233",
+   "document_date": "2026-11-23",
+   "po_number": "PO-33101",
+   "supplier_tax_id": "US-81-3302957",
+   "currency": "USD",
+   "subtotal": "143.00",
+   "tax_total": "0.00",
+   "total": "143.00",
+   "header_quotes": {
+    "document_number": "Invoice PHS-INV-778233",
+    "document_date": "Invoice date 23 Nov 2026",
+    "po_number": "Customer PO PO-33101",
+    "supplier_tax_id": "Tax reg US-81-3302957",
+    "subtotal": "Subtotal 143.00",
+    "tax_total": "Tax (exempt items 0%, others 7.25%) 0.00",
+    "total": "Balance due USD 143.00"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "PHS-GLV-M",
+     "supplier_part": "",
+     "quantity": "2000",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "0.0715",
+     "line_amount": "143.00",
+     "quantity_rejected": "",
+     "quote": "1    PHS-GLV-M   Exam glove nitrile, medium       2,000    2,000  EA     0.0715     143.00"
+    }
+   ]
+  },
+  "invoices/B11.txt": {
+   "document_type": "invoice",
+   "document_number": "TFI-3391",
+   "document_date": "2026-11-10",
+   "po_number": "PO-35200",
+   "supplier_tax_id": "US-45-1180734",
+   "currency": "USD",
+   "subtotal": "873.59",
+   "tax_total": "33.76",
+   "total": "907.35",
+   "header_quotes": {
+    "document_number": "Bill  TFI-3391",
+    "document_date": "dated 10 Nov 2026",
+    "po_number": "against PO-35200",
+    "supplier_tax_id": "tax reg US-45-1180734",
+    "subtotal": "Goods $873.59   Tax $33.76   Pay $907.35",
+    "tax_total": "Goods $873.59   Tax $33.76   Pay $907.35",
+    "total": "Goods $873.59   Tax $33.76   Pay $907.35"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "TF-220",
+     "quantity": "1102.31",
+     "unit_code": "LB",
+     "pack_size": "",
+     "unit_price": "0.4173",
+     "line_amount": "459.99",
+     "quantity_rejected": "",
+     "quote": "1102.31 LB x $0.4173/LB ............ $459.99"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "TF-310",
+     "quantity": "200",
+     "unit_code": "KG",
+     "pack_size": "",
+     "unit_price": "1.18",
+     "line_amount": "236.00",
+     "quantity_rejected": "",
+     "quote": "200 KG x $1.18/KG ............ $236.00"
+    },
+    {
+     "line_no": 3,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "TF-905",
+     "quantity": "24",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "7.40",
+     "line_amount": "177.60",
+     "quantity_rejected": "",
+     "quote": "24 EA x $7.40/EA ............ $177.60"
+    }
+   ]
+  },
+  "invoices/B12.txt": {
+   "document_type": "invoice",
+   "document_number": "TFI-3412",
+   "document_date": "2026-11-17",
+   "po_number": "PO-35201",
+   "supplier_tax_id": "US-45-1180734",
+   "currency": "USD",
+   "subtotal": "118.00",
+   "tax_total": "8.56",
+   "total": "126.56",
+   "header_quotes": {
+    "document_number": "Bill  TFI-3412",
+    "document_date": "dated 17 Nov 2026",
+    "po_number": "against PO-35201",
+    "supplier_tax_id": "tax reg US-45-1180734",
+    "subtotal": "Goods $118.00   Tax $8.56   Pay $126.56",
+    "tax_total": "Goods $118.00   Tax $8.56   Pay $126.56",
+    "total": "Goods $118.00   Tax $8.56   Pay $126.56"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "TF-310",
+     "quantity": "100",
+     "unit_code": "KG",
+     "pack_size": "",
+     "unit_price": "1.18",
+     "line_amount": "118.00",
+     "quantity_rejected": "",
+     "quote": "100 KG x $1.18/KG ............ $118.00"
+    }
+   ]
+  },
+  "invoices/B13.txt": {
+   "document_type": "invoice",
+   "document_number": "VB-2026-0471",
+   "document_date": "2026-11-22",
+   "po_number": "PO-32011",
+   "supplier_tax_id": "DE-284711936",
+   "currency": "USD",
+   "subtotal": "107.00",
+   "tax_total": "7.76",
+   "total": "114.76",
+   "header_quotes": {
+    "document_number": "RECHNUNG / INVOICE  Nr. VB-2026-0471",
+    "document_date": "Datum / Date: 22.11.2026 (TT.MM.JJJJ)",
+    "po_number": "Ihre Bestellung / Your order: PO-32011",
+    "supplier_tax_id": "USt-IdNr./VAT No.: DE-284711936",
+    "subtotal": "Nettobetrag / Net: 107,00",
+    "tax_total": "MwSt / VAT 7,25 %: 7,76",
+    "total": "Gesamtbetrag / Total USD: 114,76"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "VB-CPL-12",
+     "supplier_part": "",
+     "quantity": "10",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "10.70",
+     "line_amount": "107.00",
+     "quantity_rejected": "",
+     "quote": "1    | VB-CPL-12    | Kupplung 12 mm Alu           | 10    | ST     |    10,70 | 107,00"
+    }
+   ]
+  },
+  "invoices/B14.txt": {
+   "document_type": "invoice",
+   "document_number": "TFI-3420",
+   "document_date": "2026-11-24",
+   "po_number": "PO-35202",
+   "supplier_tax_id": "US-45-1180734",
+   "currency": "USD",
+   "subtotal": "111.08",
+   "tax_total": "7.08",
+   "total": "118.16",
+   "header_quotes": {
+    "document_number": "Bill  TFI-3420",
+    "document_date": "dated 24 Nov 2026",
+    "po_number": "against PO-35202",
+    "supplier_tax_id": "tax reg US-45-1180734",
+    "subtotal": "Goods $111.08   Tax $7.08   Pay $118.16",
+    "tax_total": "Goods $111.08   Tax $7.08   Pay $118.16",
+    "total": "Goods $111.08   Tax $7.08   Pay $118.16"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "TF-905",
+     "quantity": "12",
+     "unit_code": "EA",
+     "pack_size": "",
+     "unit_price": "7.40",
+     "line_amount": "88.08",
+     "quantity_rejected": "",
+     "quote": "12 EA x $7.40/EA ............ $88.08"
+    },
+    {
+     "line_no": 2,
+     "po_line": "",
+     "sku": "",
+     "supplier_part": "TF-220",
+     "quantity": "25",
+     "unit_code": "KG",
+     "pack_size": "",
+     "unit_price": "0.92",
+     "line_amount": "23.00",
+     "quantity_rejected": "",
+     "quote": "25 KG x $0.92/KG ............ $23.00"
+    }
+   ]
+  },
+  "invoices/B15.txt": {
+   "document_type": "invoice",
+   "document_number": "PHS-INV-778240",
+   "document_date": "2026-11-25",
+   "po_number": "PO-33199",
+   "supplier_tax_id": "US-81-3302957",
+   "currency": "USD",
+   "subtotal": "71.50",
+   "tax_total": "0.00",
+   "total": "71.50",
+   "header_quotes": {
+    "document_number": "Invoice PHS-INV-778240",
+    "document_date": "Invoice date 25 Nov 2026",
+    "po_number": "Customer PO PO-33199",
+    "supplier_tax_id": "Tax reg US-81-3302957",
+    "subtotal": "Subtotal 71.50",
+    "tax_total": "Tax (exempt items 0%, others 7.25%) 0.00",
+    "total": "Balance due USD 71.50"
+   },
+   "lines": [
+    {
+     "line_no": 1,
+     "po_line": "1",
+     "sku": "PHS-GLV-M",
+     "supplier_part": "",
+     "quantity": "10",
+     "unit_code": "BX",
+     "pack_size": "",
+     "unit_price": "7.15",
+     "line_amount": "71.50",
+     "quantity_rejected": "",
+     "quote": "1    PHS-GLV-M   Exam glove nitrile, medium          10       10  BX       7.15      71.50"
+    }
+   ]
+  }
+ },
+ "exceptions": [
+  {
+   "kind": "quantity_over_received",
+   "doc": "invoices/B02.txt",
+   "line_no": 2,
+   "values": {
+    "excess": {
+     "value": "5",
+     "unit": "EA"
+    }
+   }
+  },
+  {
+   "kind": "duplicate_invoice",
+   "doc": "invoices/B03.txt",
+   "line_no": 0,
+   "values": {
+    "of": "invoices/B01.txt"
+   }
+  },
+  {
+   "kind": "price_mismatch",
+   "doc": "invoices/B05.txt",
+   "line_no": 1,
+   "values": {
+    "difference": "1.20"
+   }
+  },
+  {
+   "kind": "quantity_over_received",
+   "doc": "invoices/B06.txt",
+   "line_no": 1,
+   "values": {
+    "excess": {
+     "value": "4",
+     "unit": "EA"
+    }
+   }
+  },
+  {
+   "kind": "quantity_over_ordered",
+   "doc": "invoices/B06.txt",
+   "line_no": 1,
+   "values": {
+    "excess": {
+     "value": "4",
+     "unit": "EA"
+    }
+   }
+  },
+  {
+   "kind": "tax_mismatch",
+   "doc": "invoices/B08.txt",
+   "line_no": 0,
+   "values": {
+    "expected": "0.00",
+    "printed": "27.84",
+    "difference": "27.84"
+   }
+  },
+  {
+   "kind": "possible_duplicate",
+   "doc": "invoices/B10.txt",
+   "line_no": 0,
+   "values": {
+    "of": "invoices/B09.txt"
+   }
+  },
+  {
+   "kind": "missing_receipt",
+   "doc": "invoices_edi.csv@L5",
+   "line_no": 1,
+   "values": {
+    "ordered": {
+     "value": "12",
+     "unit": "EA"
+    }
+   }
+  },
+  {
+   "kind": "unit_unknown",
+   "doc": "invoices_edi.csv@L6",
+   "line_no": 1,
+   "values": {}
+  },
+  {
+   "kind": "tax_mismatch",
+   "doc": "invoices/B12.txt",
+   "line_no": 0,
+   "values": {
+    "expected": "3.54",
+    "printed": "8.56",
+    "difference": "5.02"
+   }
+  },
+  {
+   "kind": "currency_mismatch",
+   "doc": "invoices/B13.txt",
+   "line_no": 0,
+   "values": {
+    "invoice": "USD",
+    "po": "EUR"
+   }
+  },
+  {
+   "kind": "supplier_mismatch",
+   "doc": "invoices_edi.csv@L7",
+   "line_no": 0,
+   "values": {
+    "printed": "US196640358",
+    "on_file": "US196640385"
+   }
+  },
+  {
+   "kind": "total_arithmetic",
+   "doc": "invoices_edi.csv@L7",
+   "line_no": 0,
+   "values": {
+    "which": "total",
+    "difference": "-0.27"
+   }
+  },
+  {
+   "kind": "line_arithmetic",
+   "doc": "invoices/B14.txt",
+   "line_no": 1,
+   "values": {
+    "difference": "-0.72"
+   }
+  },
+  {
+   "kind": "unmatched_line",
+   "doc": "invoices/B14.txt",
+   "line_no": 2,
+   "values": {}
+  },
+  {
+   "kind": "no_po",
+   "doc": "invoices/B15.txt",
+   "line_no": 0,
+   "values": {}
+  }
+ ],
+ "clear": [
+  "invoices/B01.txt",
+  "invoices/B04.txt",
+  "invoices/B07.txt",
+  "invoices/B09.txt",
+  "invoices_edi.csv@L2",
+  "invoices/B11.txt"
+ ],
+ "invoices": [
+  "invoices/B01.txt",
+  "invoices/B02.txt",
+  "invoices/B03.txt",
+  "invoices/B04.txt",
+  "invoices/B05.txt",
+  "invoices/B06.txt",
+  "invoices/B07.txt",
+  "invoices/B08.txt",
+  "invoices/B09.txt",
+  "invoices/B10.txt",
+  "invoices_edi.csv@L2",
+  "invoices_edi.csv@L5",
+  "invoices_edi.csv@L6",
+  "invoices/B11.txt",
+  "invoices/B12.txt",
+  "invoices/B13.txt",
+  "invoices_edi.csv@L7",
+  "invoices/B14.txt",
+  "invoices/B15.txt"
+ ],
+ "receipts": [
+  "receipts.csv@L2",
+  "receipts/RR-31002-A.txt",
+  "receipts.csv@L5",
+  "receipts.csv@L8",
+  "receipts.csv@L9",
+  "receipts/PS-33100-1.txt",
+  "receipts.csv@L10",
+  "receipts.csv@L11",
+  "receipts.csv@L12",
+  "receipts.csv@L15",
+  "receipts.csv@L16",
+  "receipts.csv@L19",
+  "receipts.csv@L20"
+ ]
+}

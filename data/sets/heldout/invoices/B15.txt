@@ -1,0 +1,20 @@
+PINECREST HOSPITAL SUPPLY                SPECIMEN, made-up test document
+Invoice PHS-INV-778240          Page 1 of 2
+Invoice date 25 Nov 2026   Customer PO PO-33199   Tax reg US-81-3302957
+Bill to: Northfield Assembly Co., Accounts Payable
+
+Line Item #      Description                    Ordered  Shipped  UOM     Price     Amount
+1    PHS-GLV-M   Exam glove nitrile, medium          10       10  BX       7.15      71.50
+
+continued on page 2
+
+PINECREST HOSPITAL SUPPLY                SPECIMEN, made-up test document
+Invoice PHS-INV-778240          Page 2 of 2
+Invoice date 25 Nov 2026   Customer PO PO-33199   Tax reg US-81-3302957
+Bill to: Northfield Assembly Co., Accounts Payable
+
+
+Subtotal 71.50
+Tax (exempt items 0%, others 7.25%) 0.00
+Balance due USD 71.50
+Ordered = quantity on your PO in each. Shipped = quantity billed.

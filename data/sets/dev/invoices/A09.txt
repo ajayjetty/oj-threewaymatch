@@ -1,0 +1,17 @@
+BRIGHTWATER LAB SUPPLY                          SPECIMEN - made-up test document
+1180 Harlan Way, Suite 4, Rivermont, OH 43990
+Tax ID: US-41-7730125
+
+INVOICE
+Invoice No: BWL-1060      Invoice Date: Oct 18, 2026
+Customer PO: PO-4412      Terms: Net 30
+Bill To: Northfield Assembly Co., Receiving Dock 2
+
+Ln  Item       Description                           Qty  UOM   Unit Price     Amount
+1   LAB-0330   Pipette tips 200 uL, racked           672  EA       $0.1198     $80.51
+
+                                              Subtotal:        $80.51
+                                              Sales tax 8.25%:    $6.64
+                                              Total due:       $87.15
+
+Remit to: Brightwater Lab Supply, PO Box 22, Rivermont OH. Questions: ar@brightwater.example

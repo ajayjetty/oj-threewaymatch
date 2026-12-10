@@ -1,0 +1,14 @@
+sku,supplier_id,supplier_part,description,base_unit,tax_code
+LAB-0217,S01,BW-7731,"Nitrile exam gloves, medium",EA,STD
+LAB-0330,S01,BW-7810,"Pipette tips 200 uL, racked",EA,STD
+LAB-0412,S01,BW-8102,Sodium chloride reagent grade,KG,STD
+LAB-0505,S01,BW-8340,Distilled water 4 L,EA,EXEMPT
+KF-M6-20,S02,K-62000,Hex bolt M6 x 20 zinc,EA,STD
+KF-W6,S02,K-60600,Flat washer M6,EA,STD
+KF-N6,S02,K-60060,Hex nut M6,EA,STD
+MMD-1101,S03,MC-11-50,"Surgical mask, ear loop, level 2, blue",EA,EXEMPT
+MMD-2203,S03,MG-22-03,"Isolation gown, universal",EA,STD
+MMD-3307,S03,MP-33-07,"Gauze pad 4x4, sterile",EA,EXEMPT
+OP-BX12,S04,OPC-1212,Corrugated box 12x12x12,EA,STD
+OP-TAPE,S04,OPT-48,Packing tape 48 mm clear,EA,STD
+OP-FILL,S04,OPF-K,Void fill paper,KG,STD

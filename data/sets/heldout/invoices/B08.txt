@@ -1,0 +1,20 @@
+PINECREST HOSPITAL SUPPLY                SPECIMEN, made-up test document
+Invoice PHS-INV-778190          Page 1 of 2
+Invoice date 16 Nov 2026   Customer PO PO-33100   Tax reg US-81-3302957
+Bill to: Northfield Assembly Co., Accounts Payable
+
+Line Item #      Description                    Ordered  Shipped  UOM     Price     Amount
+1    PHS-SYR-10  Syringe 10 mL luer lock         10,000    4,000  EA     0.0960     384.00
+
+continued on page 2
+
+PINECREST HOSPITAL SUPPLY                SPECIMEN, made-up test document
+Invoice PHS-INV-778190          Page 2 of 2
+Invoice date 16 Nov 2026   Customer PO PO-33100   Tax reg US-81-3302957
+Bill to: Northfield Assembly Co., Accounts Payable
+
+
+Subtotal 384.00
+Tax (exempt items 0%, others 7.25%) 27.84
+Balance due USD 411.84
+Ordered = quantity on your PO in each. Shipped = quantity billed.

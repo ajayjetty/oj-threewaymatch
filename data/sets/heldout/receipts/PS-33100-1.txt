@@ -1,0 +1,7 @@
+PINECREST HOSPITAL SUPPLY  PACKING SLIP PS-33100-1   SPECIMEN, made-up test document
+Ship date 07 Nov 2026   Delivered 8 Nov 2026   Customer PO PO-33100
+Item #      Description                  Ordered  This shipment  Backorder  UOM
+PHS-SYR-10  Syringe 10 mL luer lock           10              6          4  CS
+PHS-GLV-M   Exam glove nitrile, medium        40             40          0  BX
+PHS-WIPE    Disinfectant wipes, 160 cou        4              4          0  CS
+Received in full except backorder. Signed: J. Albright

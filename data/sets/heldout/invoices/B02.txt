@@ -1,0 +1,16 @@
+CALDER VALLEY INSTRUMENTS, INC.                    INVOICE
+44 Quarry Road, Bldg C                             Number:  CVI-20958
+Ashby Falls, VT 05099                              Date:    November 14, 2026
+EIN US-63-4418207                                  Your PO: PO-31002
+SPECIMEN, made-up test document                    Page 1 of 1
+Sold to: Northfield Assembly Co.   Ship via: Ground   Terms: 2% 10 Net 30
+--------------------------------------------------------------------------------------------
+Pos PO Ln  Part No.      Qty  U/M  Unit Price   Extended   Description
+1   1      CVI-PG-100      4  EA        86.50     346.00   Pressure gauge, 0-100 psi,
+                                              2.5in dial, glycerin filled
+2   2      CVI-TC-K        2  PK        42.75      85.50   Thermocouple type K, 6in stainless probe
+--------------------------------------------------------------------------------------------
+                                                Merchandise       431.50
+                                                Sales tax          31.28
+                                                Invoice total     462.78  USD
+Late payments accrue 1.5% per month. Wire details on request.

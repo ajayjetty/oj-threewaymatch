@@ -1,0 +1,6 @@
+NORTHFIELD ASSEMBLY CO. - RECEIVING REPORT  (SPECIMEN, made-up test document)
+Report no: RR-31002-A     Date received: 13 Nov 2026
+Vendor: Calder Valley Instruments    PO: PO-31002
+PO line 1  pressure gauges 0-100psi  qty 4 ea    all OK
+PO line 2  thermocouple type K       qty 2 pk    1 pk REJECTED (wrong probe length), returned
+Checked by: M. Osei

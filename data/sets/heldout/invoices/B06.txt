@@ -1,0 +1,15 @@
+Vossberg Antriebstechnik GmbH - Industriestr. 12 - 70565 Stuttgart - SPECIMEN, made-up test document
+USt-IdNr./VAT No.: DE-284711936
+RECHNUNG / INVOICE  Nr. VB-2026-0466
+Datum / Date: 20.11.2026 (TT.MM.JJJJ)
+Ihre Bestellung / Your order: PO-32010
+Kunde / Customer: Northfield Assembly Co.
+
+Pos. | Art.-Nr.     | Bezeichnung / Description    | Menge | ME     | Preis/ME | Betrag EUR
+1    | VB-CPL-12    | Kupplung 12 mm Alu           | 4     | ST     |     9,85 | 39,40
+
+Nettobetrag / Net: 39,40
+MwSt / VAT 7,25 %: 2,86
+Gesamtbetrag / Total EUR: 42,26
+ST = Stueck / each, KT = Karton / carton.
+Zahlbar innerhalb 30 Tagen ohne Abzug.

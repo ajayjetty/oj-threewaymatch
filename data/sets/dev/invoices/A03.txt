@@ -1,0 +1,19 @@
+BRIGHTWATER LAB SUPPLY                          SPECIMEN - made-up test document
+1180 Harlan Way, Suite 4, Rivermont, OH 43990
+Tax ID: US-41-7730125
+
+INVOICE
+Invoice No: BWL-1043      Invoice Date: Oct 20, 2026
+Customer PO: PO-4410      Terms: Net 30
+Bill To: Northfield Assembly Co., Receiving Dock 2
+
+Ln  Item       Description                           Qty  UOM   Unit Price     Amount
+1   LAB-0217   Nitrile exam gloves, medium         1,000  EA       $0.0840     $84.00
+2   LAB-0330   Pipette tips 200 uL, racked            20  BX        $11.52    $230.40
+3   LAB-0412   Sodium chloride reagent grade       5,000  G        $0.0148     $74.00
+
+                                              Subtotal:       $388.40
+                                              Sales tax 8.25%:   $32.04
+                                              Total due:      $420.44
+
+Remit to: Brightwater Lab Supply, PO Box 22, Rivermont OH. Questions: ar@brightwater.example

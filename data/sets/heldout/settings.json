@@ -1,0 +1,11 @@
+{
+  "tax_rates": {
+    "STD": "0.0725",
+    "RED": "0.03",
+    "EXEMPT": "0"
+  },
+  "price_tolerance": "0.01",
+  "line_tolerance": "0.01",
+  "csv_number_format": "1,234.56",
+  "csv_date_format": "YYYY-MM-DD"
+}

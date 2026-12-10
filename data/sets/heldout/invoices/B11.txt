@@ -1,0 +1,14 @@
+Tamsin Foods Ingredients  * SPECIMEN, made-up test document *
+tax reg US-45-1180734
+Bill  TFI-3391   dated 10 Nov 2026   against PO-35200
+to Northfield Assembly Co.
+
+ 1. Bakers flour, 50 lb sacks (cat TF-220)
+      1102.31 LB x $0.4173/LB ............ $459.99
+ 2. Granulated sugar (cat TF-310)
+      200 KG x $1.18/KG ............ $236.00
+ 3. Pure vanilla extract 1 L (cat TF-905)
+      24 EA x $7.40/EA ............ $177.60
+
+ Goods $873.59   Tax $33.76   Pay $907.35
+ Thank you! Bank details printed on the statement.

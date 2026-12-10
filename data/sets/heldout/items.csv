@@ -1,0 +1,16 @@
+sku,supplier_id,supplier_part,description,base_unit,tax_code
+CVI-PG-100,H1,PG100-25G,"Pressure gauge, 0-100 psi, 2.5in dial, glycerin filled",EA,STD
+CVI-TC-K,H1,TCK-6-SS,"Thermocouple type K, 6in stainless probe",EA,STD
+CVI-CAL,H1,SVC-CAL1,"On-site calibration, per visit",EA,STD
+VB-GM-40,H2,4711-040,Getriebemotor 40 W,EA,STD
+VB-BR-6204,H2,6204-2RS,Rillenkugellager 6204 2RS,EA,STD
+VB-CPL-12,H2,K12-ALU,Kupplung 12 mm Alu,EA,STD
+PHS-SYR-10,H3,SY10LL,Syringe 10 mL luer lock,EA,EXEMPT
+PHS-GLV-M,H3,GLN-M,"Exam glove nitrile, medium",EA,EXEMPT
+PHS-WIPE,H3,DW-160,"Disinfectant wipes, 160 count canister",EA,STD
+HPE-CB-12,H4,THHN12-BK,Copper building wire 12 AWG THHN,M,STD
+HPE-BRK-20,H4,QO120,Circuit breaker 1 pole 20 A,EA,STD
+HPE-CN-WN,H4,WN-YEL,"Twist-on wire nut, yellow",EA,STD
+TFI-FLR,H5,TF-220,"Bakers flour, 50 lb sacks",KG,RED
+TFI-SUG,H5,TF-310,Granulated sugar,KG,RED
+TFI-VAN,H5,TF-905,Pure vanilla extract 1 L,EA,STD

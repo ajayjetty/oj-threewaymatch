@@ -1,0 +1,15 @@
+Vossberg Antriebstechnik GmbH - Industriestr. 12 - 70565 Stuttgart - SPECIMEN, made-up test document
+USt-IdNr./VAT No.: DE-284711936
+RECHNUNG / INVOICE  Nr. VB-2026-0457
+Datum / Date: 15.11.2026 (TT.MM.JJJJ)
+Ihre Bestellung / Your order: PO-32010
+Kunde / Customer: Northfield Assembly Co.
+
+Pos. | Art.-Nr.     | Bezeichnung / Description    | Menge | ME     | Preis/ME | Betrag EUR
+1    | VB-BR-6204   | Rillenkugellager 6204 2RS    | 20    | ST     |     3,95 | 79,00
+
+Nettobetrag / Net: 79,00
+MwSt / VAT 7,25 %: 5,73
+Gesamtbetrag / Total EUR: 84,73
+ST = Stueck / each, KT = Karton / carton.
+Zahlbar innerhalb 30 Tagen ohne Abzug.

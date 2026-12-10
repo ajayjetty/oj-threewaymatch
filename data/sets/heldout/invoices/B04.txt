@@ -1,0 +1,17 @@
+Vossberg Antriebstechnik GmbH - Industriestr. 12 - 70565 Stuttgart - SPECIMEN, made-up test document
+USt-IdNr./VAT No.: DE-284711936
+RECHNUNG / INVOICE  Nr. VB-2026-0418
+Datum / Date: 08.11.2026 (TT.MM.JJJJ)
+Ihre Bestellung / Your order: PO-32010
+Kunde / Customer: Northfield Assembly Co.
+
+Pos. | Art.-Nr.     | Bezeichnung / Description    | Menge | ME     | Preis/ME | Betrag EUR
+1    | VB-GM-40     | Getriebemotor 40 W           | 8     | ST     |   212,40 | 1.699,20
+2    | VB-BR-6204   | Rillenkugellager 6204 2RS    | 3     | KT/10  |    38,90 | 116,70
+3    | VB-CPL-12    | Kupplung 12 mm Alu           | 16    | ST     |     9,85 | 157,60
+
+Nettobetrag / Net: 1.973,50
+MwSt / VAT 7,25 %: 143,08
+Gesamtbetrag / Total EUR: 2.116,58
+ST = Stueck / each, KT = Karton / carton.
+Zahlbar innerhalb 30 Tagen ohne Abzug.

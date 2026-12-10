@@ -1,0 +1,7 @@
+MARLOW MEDICAL DISPOSABLES - DELIVERY NOTE DN-6031      SPECIMEN, made-up test document
+Delivered: 11 Oct 2026     Order: PO-6031     Consignee: Northfield Assembly Co.
+Line  Cat. No.   Description              Shipped  Unit    Received  Refused  Note
+1     MC-11-50   Surgical mask, ear loop      100  BX/50        100        0
+2     MG-22-03   Isolation gown, univers      200  EA           200       20  torn packs
+3     MP-33-07   Gauze pad 4x4, sterile        50  PK/10         50        0
+Received by: dock 2, initials R.T.

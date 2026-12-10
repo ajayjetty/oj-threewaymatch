@@ -1,0 +1,16 @@
+OSTRANDER PACKAGING CO. - invoice (SPECIMEN, made-up test document)
+VAT/Tax reg: US-52-9084417
+Document: OP-22817
+Issued: 2026-10-15
+Purchase order ref.: PO-7002
+Currency: USD
+Customer: Northfield Assembly Co.
+
+Item OP-BX12 | Corrugated box 12x12x12 | qty 1,000 EA | @ 0.85 | 850.00
+Item OP-TAPE | Packing tape 48 mm clear | qty 72 EA | @ 1.50 | 108.00
+Item OP-FILL | Void fill paper | qty 25 KG | @ 3.10 | 77.50
+
+Net amount 1,035.50
+Tax 85.43
+Amount payable USD 1,120.93
+Goods remain our property until paid in full.

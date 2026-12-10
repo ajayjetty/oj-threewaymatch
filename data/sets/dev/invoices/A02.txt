@@ -1,0 +1,18 @@
+BRIGHTWATER LAB SUPPLY                          SPECIMEN - made-up test document
+1180 Harlan Way, Suite 4, Rivermont, OH 43990
+Tax ID: US-41-7730125
+
+INVOICE
+Invoice No: BWL-1051      Invoice Date: Oct 11, 2026
+Customer PO: PO-4411      Terms: Net 30
+Bill To: Northfield Assembly Co., Receiving Dock 2
+
+Ln  Item       Description                           Qty  UOM   Unit Price     Amount
+1   LAB-0505   Distilled water 4 L                     6  CS         $9.00     $54.00
+2   LAB-0217   Nitrile exam gloves, medium             4  BX         $8.40     $33.60
+
+                                              Subtotal:        $87.60
+                                              Sales tax 8.25%:    $2.77
+                                              Total due:       $90.37
+
+Remit to: Brightwater Lab Supply, PO Box 22, Rivermont OH. Questions: ar@brightwater.example
