@@ -1,0 +1,14 @@
+invoice_or_document,line,kind,what,po,po_line,sources
+invoices/A02.txt,2,Nothing received,"line 2: 400 EA billed, no receipt for the 400 EA ordered",PO-4411,2,invoices/A02.txt line 12 ; pos.csv line 6
+invoices/A04.txt,2,Billed more than received,"line 2: 200 EA billed so far, 180 EA accepted; 20 EA over",PO-6031,2,invoices/A04.txt line 10 ; pos.csv line 14 ; receipts/DN-6031.txt line 5
+invoices/A05.txt,,Tax differs,"tax $35.44 printed, $33.41 at the rates on file; $2.03 more",PO-6032,,invoices/A05.txt line 11 ; invoices/A05.txt line 8
+invoices_edi.csv@L5,1,Price differs,"line 1: $18.90/BX billed, $18.00/BX ordered; $3.60 on the line",PO-5120,1,invoices_edi.csv line 5 ; pos.csv line 8
+invoices/A03.txt,,Duplicate invoice,same as invoices/A01.txt,,,invoices/A03.txt line 6
+invoices_edi.csv@L6,1,Billed more than received,"line 1: 1,000 EA billed so far, 800 EA accepted; 200 EA over",PO-5121,1,invoices_edi.csv line 6 ; pos.csv line 11 ; receipts.csv line 10
+invoices/A08.txt,,Possible duplicate,"same as invoices/A07.txt, under another number",,,invoices/A08.txt line 3 ; invoices/A08.txt line 15
+invoices/A06.txt,,Duplicate invoice,same as invoices/A04.txt,,,invoices/A06.txt line 4
+invoices/A10.txt,,No matching purchase order,PO PO-9999 is not on file,PO-9999,,invoices/A10.txt line 5
+invoices/A11.txt,,Supplier tax id differs,"tax id US529084471 printed, US529084417 on file for the PO's supplier",PO-7003,,invoices/A11.txt line 2 ; suppliers.csv line 5
+invoices/A11.txt,,Totals do not add up,"total $58.64 printed, the figures add up to $58.46",PO-7003,,invoices/A11.txt line 13
+invoices_edi.csv@L7,1,Line does not add up,"line 1: $13.50 printed, quantity times price is $12.50",PO-5122,1,invoices_edi.csv line 7
+invoices_edi.csv@L7,2,Item not on the order,line 2: KF-N6 is not on PO-5122,PO-5122,,invoices_edi.csv line 8
