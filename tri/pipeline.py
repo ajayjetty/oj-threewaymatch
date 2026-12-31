@@ -6,11 +6,11 @@ from . import ingest, match, reader
 from .llm import Ledger
 
 
-def run(folder, mode="model", model=None, key=None, saved=None, trace=None, only=None):
+def run(folder, mode="model", model=None, key=None, saved=None, trace=None, only=None, data=None):
     """mode: model | key | off | saved (re-use readings saved by an earlier model run; no call).
     Returns the typed result with the readings used, every quote check, and the cost."""
     tr = trace or (lambda **kw: None)
-    data = ingest.load_set(folder)
+    data = data if data is not None else ingest.load_set(folder)
     tr(step="read_csv", folder=os.path.basename(folder.rstrip("/")), csv_documents=len(data["csv_docs"]),
        pos=len(data["pos"]), items=len(data["items"]), text_documents=len(data["texts"]),
        rejected_rows=len(data["rejected_rows"]))

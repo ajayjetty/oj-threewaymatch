@@ -104,11 +104,16 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     if args.cmd == "match":
+        try:
+            data = ingest.load_set(args.folder)
+        except (FileNotFoundError, ValueError) as e:
+            print(e, file=sys.stderr)
+            raise SystemExit(2)
         m = Model(args.model or DEFAULT_MODEL, args.effort or DEFAULT_EFFORT, args.dry_run) if args.reader == "model" else None
         out = args.out or os.path.join(os.getcwd(), "tri-out")
         os.makedirs(out, exist_ok=True)
         tr = trace.Trace(os.path.join(out, "trace.jsonl"))
-        res, _ = pipeline.run(args.folder, args.reader, model=m, trace=tr)
+        res, _ = pipeline.run(args.folder, args.reader, model=m, trace=tr, data=data)
         tr.close()
         report.write(out, res)
         print(summary(res))
