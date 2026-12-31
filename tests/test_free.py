@@ -137,6 +137,18 @@ class Checks(unittest.TestCase):
     def kinds(self, res, doc):
         return sorted(e["kind"] for e in res["exceptions"] if e["doc"] == doc)
 
+    def test_missing_invoice_tax_id_with_supplier_id_on_file(self):
+        data = ingest.load_set(SET("heldout"))
+        inv = next(d for d in data["csv_docs"] if d["number"] == "HPE-55201")
+        inv["supplier_tax_id"] = ""
+        res = match.run(data, data["csv_docs"])
+        findings = [e for e in res["exceptions"] if e["doc"] == inv["doc"] and e["kind"] == "supplier_mismatch"]
+        self.assertEqual(len(findings), 1)
+        finding = findings[0]
+        self.assertEqual(finding["values"], {"printed": "", "on_file": "US196640385"})
+        self.assertEqual(finding["sources"], [inv["header_src"]["supplier_tax_id"], data["suppliers"]["H4"]["src"]])
+        self.assertIn("tax id missing", report.describe(finding))
+
     def test_price_raised_is_listed(self):
         # the quote check refuses values not in the row, so the row on the page is changed too
         data = ingest.load_set(SET("dev"))

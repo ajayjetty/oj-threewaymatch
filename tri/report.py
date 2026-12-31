@@ -37,6 +37,8 @@ def describe(e):
     if k == "no_po":
         return f"PO {v.get('printed') or 'not printed'} is not on file"
     if k == "supplier_mismatch":
+        if not v["printed"]:
+            return f"tax id missing from invoice, {v['on_file']} on file for the PO's supplier"
         return f"tax id {v['printed']} printed, {v['on_file']} on file for the PO's supplier"
     if k == "currency_mismatch":
         return f"billed in {v['invoice']}, ordered in {v['po']}; price and tax not checked"
