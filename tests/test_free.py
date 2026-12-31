@@ -223,5 +223,27 @@ class Page(unittest.TestCase):
             httpd.shutdown()
 
 
+
+class UnknownSkuWithPoLine(unittest.TestCase):
+    def test_unknown_sku_is_flagged_even_with_valid_po_line(self):
+        from tri.match import Engine
+        data = {
+            "settings": {"price_tolerance": "0.01", "line_tolerance": "0.01", "tax_rates": {}},
+            "items": {"FAKE-ITEM-1": {"sku": "FAKE-ITEM-1", "base_unit": "EA", "tax_code": "T1"}},
+            "parts": {},
+            "units": {},
+            "suppliers": {},
+            "pos": {},
+        }
+        po = {
+            "po_number": "PO-999",
+            "lines": {3: {"po_line": 3, "sku": "FAKE-ITEM-1"}},
+        }
+        eng = Engine(data)
+        pl, item, reason = eng.link({"po_line": 3, "sku": "FAKE-UNKNOWN-99"}, po, "SUP-1")
+        self.assertIsNone(pl)
+        self.assertIsNone(item)
+        self.assertIn("not in the item list", reason)
+
 if __name__ == "__main__":
     unittest.main()
