@@ -3,6 +3,9 @@ import ast
 import copy
 import json
 import os
+import subprocess
+import sys
+import tempfile
 import threading
 import unittest
 import urllib.request
@@ -221,6 +224,52 @@ class Page(unittest.TestCase):
             self.assertNotIn("price_mismatch", text)
         finally:
             httpd.shutdown()
+
+
+class FolderValidation(unittest.TestCase):
+    def _run_match(self, folder, out_dir):
+        return subprocess.run(
+            [sys.executable, "-m", "tri", "match", folder, "--reader", "off", "--out", out_dir],
+            cwd=ROOT, capture_output=True, text=True,
+        )
+
+    def test_missing_folder_exits_2_without_writing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            missing = os.path.join(tmp, "does_not_exist")
+            out_dir = os.path.join(tmp, "out")
+            r = self._run_match(missing, out_dir)
+            self.assertEqual(r.returncode, 2)
+            lines = [ln for ln in r.stderr.strip().splitlines() if ln.strip()]
+            self.assertEqual(len(lines), 1)
+            self.assertIn(missing, lines[0])
+            self.assertIn("does not exist", lines[0].lower())
+            self.assertFalse(os.path.exists(out_dir))
+
+    def test_empty_folder_exits_2_without_writing(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            empty = os.path.join(tmp, "empty")
+            os.makedirs(empty)
+            out_dir = os.path.join(tmp, "out")
+            r = self._run_match(empty, out_dir)
+            self.assertEqual(r.returncode, 2)
+            lines = [ln for ln in r.stderr.strip().splitlines() if ln.strip()]
+            self.assertEqual(len(lines), 1)
+            self.assertIn(empty, lines[0])
+            for expected in ("pos.csv", "invoices_edi.csv", "receipts.csv"):
+                self.assertIn(expected, lines[0])
+            self.assertFalse(os.path.exists(out_dir))
+
+    def test_partial_folder_still_runs(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            partial = os.path.join(tmp, "partial")
+            os.makedirs(partial)
+            with open(os.path.join(partial, "pos.csv"), "w", encoding="utf-8") as f:
+                f.write("po_number,po_line,supplier_id,po_date,sku,quantity,unit,unit_price,currency\n")
+                f.write("PO-1,1,SUP-1,2026-10-01,SKU-1,10,EA,5.00,USD\n")
+            out_dir = os.path.join(tmp, "out")
+            r = self._run_match(partial, out_dir)
+            self.assertEqual(r.returncode, 0, r.stderr)
+            self.assertTrue(os.path.exists(os.path.join(out_dir, "result.json")))
 
 
 if __name__ == "__main__":
