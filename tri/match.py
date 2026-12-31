@@ -55,6 +55,9 @@ class Engine:
                 return None, self.item_for(line, supplier_id), f"PO line {line['po_line']} is not on {po['po_number']}"
             item = self.d["items"].get(pl["sku"])
             named = self.item_for(line, supplier_id)
+            if named is None and (line.get("sku") or line.get("supplier_part")):
+                printed = line.get("sku") or line.get("supplier_part")
+                return None, None, f"PO line {line['po_line']} is item {pl['sku']}, the line names {printed}, which is not in the item list"
             if named is not None and item is not None and named["sku"] != item["sku"]:
                 return None, named, f"PO line {line['po_line']} is item {item['sku']}, the line names {named['sku']}"
             return pl, item, None
