@@ -106,7 +106,7 @@ def main(argv=None):
     if args.cmd == "match":
         try:
             data = ingest.load_set(args.folder)
-        except (FileNotFoundError, ValueError) as e:
+        except ingest.FolderError as e:
             print(e, file=sys.stderr)
             raise SystemExit(2)
         m = Model(args.model or DEFAULT_MODEL, args.effort or DEFAULT_EFFORT, args.dry_run) if args.reader == "model" else None
