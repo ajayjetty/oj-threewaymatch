@@ -167,6 +167,35 @@ class Checks(unittest.TestCase):
         self.assertIn("invoices/A01.txt", reviewed)
         self.assertNotIn("invoices/A01.txt", {e["doc"] for e in res["exceptions"] if e["kind"] != "needs_review"})
 
+    def test_edi_conflicting_header_across_rows_flagged(self):
+        import shutil
+        import tempfile
+        with tempfile.TemporaryDirectory() as d:
+            tmp = os.path.join(d, "qa")
+            shutil.copytree(SET("heldout"), tmp)
+            p = os.path.join(tmp, "invoices_edi.csv")
+            with open(p, encoding="utf-8") as f:
+                lines = f.read().splitlines()
+            # Row 3 (index 2) is the 2nd row of HPE-55120: change subtotal 466.40 -> 999.00
+            lines[2] = lines[2].replace(",466.40,", ",999.00,", 1)
+            with open(p, "w", encoding="utf-8", newline="\n") as f:
+                f.write("\n".join(lines) + "\n")
+            res, _ = pipeline.run(tmp, "off")
+            inv = next(i for i in res["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+            self.assertEqual(inv["status"], "review")
+            ex = [e for e in res["exceptions"] if e["doc"] == "invoices_edi.csv@L2" and e["kind"] == "needs_review"]
+            self.assertTrue(ex)
+            self.assertIn("subtotal", ex[0]["reason"])
+            self.assertEqual({(s["file"], s["line"]) for s in ex[0]["sources"]},
+                             {("invoices_edi.csv", 2), ("invoices_edi.csv", 3)})
+            # Equivalent numeric formatting (466.4 vs 466.40) stays clear
+            lines[2] = lines[2].replace(",999.00,", ",466.4,", 1)
+            with open(p, "w", encoding="utf-8", newline="\n") as f:
+                f.write("\n".join(lines) + "\n")
+            res2, _ = pipeline.run(tmp, "off")
+            inv2 = next(i for i in res2["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+            self.assertEqual(inv2["status"], "clear")
+
 
 class Baseline(unittest.TestCase):
     def test_b1_names_no_kinds(self):

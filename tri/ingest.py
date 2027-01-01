@@ -88,14 +88,27 @@ def load_set(folder):
     # electronic invoices: one document per invoice number and run of rows
     cur = None
     for n, r in _rows(os.path.join(folder, "invoices_edi.csv")):
+        header = {"date": r["invoice_date"], "po_number": r["po_number"], "supplier_tax_id": r["supplier_tax_id"],
+                  "currency": r["currency"], "subtotal": num(r["subtotal"]), "tax_total": num(r["tax_total"]),
+                  "total": num(r["total"])}
         if cur is None or cur["number"] != r["invoice_number"] or cur["_last"] != n - 1:
             cur = _doc(f"invoices_edi.csv@L{n}", "invoice", "csv", "invoices_edi.csv")
-            cur.update(number=r["invoice_number"], date=r["invoice_date"], po_number=r["po_number"],
-                       supplier_tax_id=r["supplier_tax_id"], currency=r["currency"], subtotal=num(r["subtotal"]),
-                       tax_total=num(r["tax_total"]), total=num(r["total"]))
-            for f in ("number", "date", "po_number", "supplier_tax_id", "subtotal", "tax_total", "total"):
+            cur.update(number=r["invoice_number"], **header)
+            for f in ("number", "date", "po_number", "supplier_tax_id", "currency", "subtotal", "tax_total", "total"):
                 cur["header_src"][f] = src("invoices_edi.csv", n)
             docs.append(cur)
+        else:
+            for f, val in header.items():
+                if val != cur[f]:
+                    first_src = cur["header_src"][f]
+                    row_src = src("invoices_edi.csv", n)
+                    raw_col = "invoice_date" if f == "date" else f
+                    cur["review"].append(
+                        f"{f.replace('_', ' ')} differs across rows ({cur[f]} on line {first_src['line']}, "
+                        f"{val if val is not None else r.get(raw_col, '')} on line {n})")
+                    for s_ in (first_src, row_src):
+                        if s_ not in cur["review_src"]:
+                            cur["review_src"].append(s_)
         cur["_last"] = n
         vals = [num(r[k]) for k in ("line_no", "quantity", "unit_price", "line_amount")]
         if any(v is None for v in vals):
@@ -124,4 +137,4 @@ def load_set(folder):
 def _doc(doc_id, kind, source, file):
     return {"doc": doc_id, "kind": kind, "source": source, "file": file, "number": None, "date": None, "po_number": None,
             "supplier_tax_id": None, "currency": None, "subtotal": None, "tax_total": None, "total": None,
-            "header_src": {}, "lines": [], "review": [], "line_review": {}}
+            "header_src": {}, "lines": [], "review": [], "review_src": [], "line_review": {}}

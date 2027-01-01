@@ -115,7 +115,7 @@ class Engine:
         self.invoices.append(rec)
         hs = inv["header_src"]
         if inv["review"]:
-            self.ex(REVIEW_KIND, inv, reason="; ".join(inv["review"]))
+            self.ex(REVIEW_KIND, inv, reason="; ".join(inv["review"]), sources=inv.get("review_src"))
             rec["status"] = "review"
             return
         po = self.d["pos"].get(canon_id(inv["po_number"])) if inv["po_number"] else None
