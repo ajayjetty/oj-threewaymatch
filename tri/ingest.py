@@ -91,8 +91,13 @@ def load_set(folder):
         if cur is None or cur["number"] != r["invoice_number"] or cur["_last"] != n - 1:
             cur = _doc(f"invoices_edi.csv@L{n}", "invoice", "csv", "invoices_edi.csv")
             cur.update(number=r["invoice_number"], date=r["invoice_date"], po_number=r["po_number"],
-                       supplier_tax_id=r["supplier_tax_id"], currency=r["currency"], subtotal=num(r["subtotal"]),
-                       tax_total=num(r["tax_total"]), total=num(r["total"]))
+                       supplier_tax_id=r["supplier_tax_id"], currency=r["currency"])
+            for f in ("subtotal", "tax_total", "total"):
+                raw = (r.get(f) or "").strip()
+                val = num(raw)
+                cur[f] = val
+                if val is None and raw:
+                    cur.setdefault("bad_amounts", {})[f] = raw
             for f in ("number", "date", "po_number", "supplier_tax_id", "subtotal", "tax_total", "total"):
                 cur["header_src"][f] = src("invoices_edi.csv", n)
             docs.append(cur)

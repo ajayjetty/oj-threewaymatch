@@ -3,6 +3,7 @@ import ast
 import copy
 import json
 import os
+import tempfile
 import threading
 import unittest
 import urllib.request
@@ -166,6 +167,49 @@ class Checks(unittest.TestCase):
         reviewed = {e["doc"] for e in res["exceptions"] if e["kind"] == "needs_review"}
         self.assertIn("invoices/A01.txt", reviewed)
         self.assertNotIn("invoices/A01.txt", {e["doc"] for e in res["exceptions"] if e["kind"] != "needs_review"})
+
+    def _run_edi_invoice(self, subtotal="100.00", tax_total="0.00", total="100.00", unit_price="10.00"):
+        with tempfile.TemporaryDirectory() as tmp:
+            files = {
+                "settings.json": json.dumps({"tax_rates": {"STD": "0.10", "EX": "0.00"}, "price_tolerance": "0.01", "line_tolerance": "0.01"}),
+                "suppliers.csv": "supplier_id,name,tax_id,currency\nSUP-1,Acme,TAX-1,USD\n",
+                "items.csv": "sku,supplier_id,supplier_part,base_unit,tax_code\nSKU-1,SUP-1,P-1,EA,EX\n",
+                "item_units.csv": "sku,unit,factor_to_base\n",
+                "pos.csv": "po_number,po_line,supplier_id,po_date,sku,quantity,unit,unit_price,currency\nPO-1,1,SUP-1,2026-10-01,SKU-1,10,EA,10.00,USD\n",
+                "receipts.csv": "receipt_number,receipt_date,po_number,po_line,sku,quantity_received,quantity_rejected,unit\nREC-1,2026-10-02,PO-1,1,SKU-1,10,0,EA\n",
+                "invoices_edi.csv": (
+                    "invoice_number,invoice_date,po_number,supplier_tax_id,currency,subtotal,tax_total,total,line_no,po_line,sku,quantity,unit,unit_price,line_amount\n"
+                    f"INV-1,2026-10-03,PO-1,TAX-1,USD,{subtotal},{tax_total},{total},1,1,SKU-1,10,EA,{unit_price},100.00\n"
+                ),
+            }
+            for name, content in files.items():
+                with open(os.path.join(tmp, name), "w", encoding="utf-8") as f:
+                    f.write(content)
+            res, _ = pipeline.run(tmp, "off")
+            return res
+
+    def test_missing_or_unreadable_invoice_amounts_go_to_review(self):
+        for field, label in (("subtotal", "subtotal"), ("tax_total", "tax total"), ("total", "total")):
+            res = self._run_edi_invoice(**{field: ""})
+            self.assertEqual(res["invoices"][0]["status"], "review")
+            reasons = [e["reason"] for e in res["exceptions"] if e["kind"] == "needs_review"]
+            self.assertTrue(any(f"{label} is missing" in r for r in reasons), (field, reasons))
+
+            res_bad = self._run_edi_invoice(**{field: "NOT_A_NUMBER"})
+            self.assertEqual(res_bad["invoices"][0]["status"], "review")
+            reasons_bad = [e["reason"] for e in res_bad["exceptions"] if e["kind"] == "needs_review"]
+            self.assertTrue(any(f"{label} cannot be read: NOT_A_NUMBER" in r for r in reasons_bad), (field, reasons_bad))
+
+        # Other checks on the invoice still run when an amount is missing
+        res_other = self._run_edi_invoice(tax_total="", unit_price="12.00")
+        kinds = {e["kind"] for e in res_other["exceptions"]}
+        self.assertIn("needs_review", kinds)
+        self.assertIn("price_mismatch", kinds)
+
+    def test_printed_zero_tax_is_clear(self):
+        res = self._run_edi_invoice(subtotal="100.00", tax_total="0.00", total="100.00")
+        self.assertEqual(res["invoices"][0]["status"], "clear", res["exceptions"])
+        self.assertEqual(res["exceptions"], [])
 
 
 class Baseline(unittest.TestCase):
