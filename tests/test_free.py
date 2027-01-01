@@ -198,7 +198,8 @@ class NothingSent(unittest.TestCase):
         for name in os.listdir(os.path.join(ROOT, "tri")):
             if not name.endswith(".py"):
                 continue
-            tree = ast.parse(open(os.path.join(ROOT, "tri", name)).read())
+            with open(os.path.join(ROOT, "tri", name)) as f:
+                tree = ast.parse(f.read())
             mods = {a.name.split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.Import) for a in n.names}
             mods |= {(n.module or "").split(".")[0] for n in ast.walk(tree) if isinstance(n, ast.ImportFrom)}
             self.assertFalse(mods & {"smtplib", "requests", "urllib3", "httpx", "socket"}, name)
@@ -211,13 +212,16 @@ class Page(unittest.TestCase):
         from http.server import ThreadingHTTPServer
         from tri import server
         httpd = ThreadingHTTPServer(("127.0.0.1", 0), server.H)
+        self.addCleanup(httpd.server_close)
         threading.Thread(target=httpd.serve_forever, daemon=True).start()
         base = f"http://127.0.0.1:{httpd.server_address[1]}"
         try:
-            self.assertIn(b"Invoice, order and receipt match", urllib.request.urlopen(base + "/").read())
+            with urllib.request.urlopen(base + "/") as resp:
+                self.assertIn(b"Invoice, order and receipt match", resp.read())
             req = urllib.request.Request(base + "/api/run", data=json.dumps({"set": "heldout", "reader": "key"}).encode(),
                                          method="POST")
-            r = json.loads(urllib.request.urlopen(req).read())
+            with urllib.request.urlopen(req) as resp:
+                r = json.loads(resp.read())
             self.assertEqual(r["score"]["found"], r["score"]["key_exceptions"])
             text = json.dumps(r)
             self.assertNotIn("—", text)

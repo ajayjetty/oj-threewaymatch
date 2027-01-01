@@ -45,10 +45,11 @@ def _key_from_file():
     process environment. TRI_KEY_SUFFIX, when set, must equal the key's last characters. The key is never printed."""
     path = os.path.expanduser(os.environ["TRI_KEY_FILE"])
     key = None
-    for line in open(path):
-        if line.strip().startswith("ANTHROPIC_API_KEY="):
-            key = line.split("=", 1)[1].strip().strip("'\"")
-            break
+    with open(path) as f:
+        for line in f:
+            if line.strip().startswith("ANTHROPIC_API_KEY="):
+                key = line.split("=", 1)[1].strip().strip("'\"")
+                break
     if not key:
         raise SystemExit(f"No ANTHROPIC_API_KEY line in {path}.")
     want = os.environ.get("TRI_KEY_SUFFIX")

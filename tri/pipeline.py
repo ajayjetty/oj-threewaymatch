@@ -55,4 +55,7 @@ def run(folder, mode="model", model=None, key=None, saved=None, trace=None, only
 
 def load_key(root, set_name):
     p = os.path.join(root, "data", "keys", f"{set_name}.json")
-    return json.load(open(p)) if os.path.exists(p) else None
+    if not os.path.exists(p):
+        return None
+    with open(p) as f:
+        return json.load(f)

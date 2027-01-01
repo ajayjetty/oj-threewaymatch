@@ -20,10 +20,15 @@ from .llm import DEFAULT_EFFORT, DEFAULT_MODEL, Model
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+def _read_json(path):
+    with open(path) as f:
+        return json.load(f)
+
+
 def latest_model_readings(set_name):
     runs = sorted(glob.glob(os.path.join(ROOT, "runs", f"{set_name}-model-*", "result.json")))
-    runs = [r for r in runs if not json.load(open(r))["cost"].get("estimated")]
-    return (json.load(open(runs[-1]))["readings"], os.path.basename(os.path.dirname(runs[-1]))) if runs else ({}, None)
+    runs = [r for r in runs if not _read_json(r)["cost"].get("estimated")]
+    return (_read_json(runs[-1])["readings"], os.path.basename(os.path.dirname(runs[-1]))) if runs else ({}, None)
 
 
 def run_eval(set_name, mode, model=None, effort=None, dry_run=False, out=None):
@@ -127,7 +132,7 @@ def main(argv=None):
         data = ingest.load_set(os.path.join(ROOT, "data", "sets", args.set))
         print(json.dumps(score.baseline_b1(data, key, data["csv_docs"]), indent=1))
     elif args.cmd == "rescore":
-        res = json.load(open(os.path.join(args.run, "result.json")))
+        res = _read_json(os.path.join(args.run, "result.json"))
         key = pipeline.load_key(ROOT, res["set"])
         res["score"] = score.score(res, key)
         if res["readings"]:
