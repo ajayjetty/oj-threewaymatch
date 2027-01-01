@@ -16,13 +16,18 @@ ROOT = cli.ROOT
 SETS = ("dev", "heldout")
 
 
+def _read_text(path):
+    with open(path) as f:
+        return f.read()
+
+
 def _sets():
     out = []
     for s in SETS:
         folder = os.path.join(ROOT, "data", "sets", s)
         data = ingest.load_set(folder)
         out.append({"set": s, "documents": {t["doc"]: t["text"] for t in data["texts"]},
-                    "csv": {f: open(os.path.join(folder, f)).read() for f in sorted(os.listdir(folder)) if f.endswith(".csv")},
+                    "csv": {f: _read_text(os.path.join(folder, f)) for f in sorted(os.listdir(folder)) if f.endswith(".csv")},
                     "saved_model_run": cli.latest_model_readings(s)[1]})
     return out
 
@@ -72,7 +77,8 @@ class H(BaseHTTPRequestHandler):
     def do_GET(self):
         u = urlparse(self.path)
         if u.path == "/":
-            body = open(os.path.join(ROOT, "demo", "index.html"), "rb").read()
+            with open(os.path.join(ROOT, "demo", "index.html"), "rb") as f:
+                body = f.read()
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
             self.send_header("Content-Length", str(len(body)))

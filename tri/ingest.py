@@ -28,11 +28,18 @@ def src(file, line, quote=None):
     return out
 
 
+class FolderError(Exception):
+    """Raised when the input set folder is missing or contains no documents."""
+
+
 def load_set(folder):
+    if not os.path.isdir(folder):
+        raise FolderError(f"Folder does not exist: {folder}")
     s = dict(DEFAULT_SETTINGS)
     sp = os.path.join(folder, "settings.json")
     if os.path.exists(sp):
-        s.update(json.load(open(sp)))
+        with open(sp) as f:
+            s.update(json.load(f))
     fmt = s["csv_number_format"]
     num = lambda x: csv_number(x, fmt)
     rejected = []
@@ -115,7 +122,14 @@ def load_set(folder):
         if os.path.isdir(p):
             for name in sorted(os.listdir(p)):
                 if name.endswith(".txt"):
-                    texts.append({"doc": f"{sub}/{name}", "kind_hint": kind, "text": open(os.path.join(p, name)).read()})
+                    with open(os.path.join(p, name)) as f:
+                        texts.append({"doc": f"{sub}/{name}", "kind_hint": kind, "text": f.read()})
+
+    if not pos and not docs and not texts:
+        raise FolderError(
+            f"No purchase orders, invoices, or receipts found in {folder} "
+            "(looked for pos.csv, invoices_edi.csv, receipts.csv, invoices/*.txt, receipts/*.txt)."
+        )
 
     return {"folder": folder, "settings": s, "suppliers": suppliers, "items": items, "parts": parts, "units": units,
             "pos": pos, "csv_docs": docs, "texts": texts, "rejected_rows": rejected}

@@ -64,7 +64,8 @@ def describe(e):
 
 def write(out_dir, res):
     os.makedirs(out_dir, exist_ok=True)
-    json.dump(res, open(os.path.join(out_dir, "result.json"), "w"), indent=1, default=str)
+    with open(os.path.join(out_dir, "result.json"), "w") as f:
+        json.dump(res, f, indent=1, default=str)
     with open(os.path.join(out_dir, "exceptions.csv"), "w", newline="") as f:
         w = csv.writer(f)
         w.writerow(["invoice_or_document", "line", "kind", "what", "po", "po_line", "sources"])
@@ -94,4 +95,5 @@ def write(out_dir, res):
             lines.append(f"- {e['doc']}: {KIND_WORDS[e['kind']]}: {describe(e)}")
     c = res["cost"]
     lines += ["", f"Model calls {c['calls']}, {c['input_tokens']:,} tokens in, {c['output_tokens']:,} out, ${c['cost_usd']:.4f}."]
-    open(os.path.join(out_dir, "report.md"), "w").write("\n".join(lines) + "\n")
+    with open(os.path.join(out_dir, "report.md"), "w") as f:
+        f.write("\n".join(lines) + "\n")

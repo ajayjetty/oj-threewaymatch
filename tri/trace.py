@@ -25,14 +25,15 @@ class Trace:
 def show(path):
     """Plain lines a person can read."""
     out = []
-    for line in open(path):
-        r = json.loads(line)
-        step = r.pop("step", "?")
-        ms = r.pop("ms", 0)
-        rest = ", ".join(f"{k}={v}" for k, v in r.items() if k not in ("checks",))
-        if "checks" in r:
-            bad = [c for c in r["checks"] if not c["ok"]]
-            rest += f", checks {len(r['checks']) - len(bad)} passed, {len(bad)} failed"
-            rest += "".join(f"\n      failed: {c['where']} {c['field']}: {c['why']}" for c in bad)
-        out.append(f"{ms:>9.1f} ms  {step:<20} {rest}")
+    with open(path) as f:
+        for line in f:
+            r = json.loads(line)
+            step = r.pop("step", "?")
+            ms = r.pop("ms", 0)
+            rest = ", ".join(f"{k}={v}" for k, v in r.items() if k not in ("checks",))
+            if "checks" in r:
+                bad = [c for c in r["checks"] if not c["ok"]]
+                rest += f", checks {len(r['checks']) - len(bad)} passed, {len(bad)} failed"
+                rest += "".join(f"\n      failed: {c['where']} {c['field']}: {c['why']}" for c in bad)
+            out.append(f"{ms:>9.1f} ms  {step:<20} {rest}")
     return "\n".join(out)
