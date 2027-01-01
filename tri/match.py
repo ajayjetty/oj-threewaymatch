@@ -238,7 +238,13 @@ class Engine:
                     "invoiced_so_far": qty(so_far, bu), "ordered": qty(po_base, bu),
                     "excess": qty(min(base, so_far - po_base), bu)}, sources=[lsrc, psrc])
 
-        # 13 totals, 14 tax: only when every line was read
+        # 13 totals, 14 tax: missing or unreadable amounts go to review; other checks still run
+        bad_amounts = inv.get("bad_amounts") or {}
+        for field, label in (("subtotal", "subtotal"), ("tax_total", "tax total"), ("total", "total")):
+            if inv[field] is None:
+                raw = bad_amounts.get(field)
+                reason = f"{label} cannot be read: {raw}" if raw else f"{label} is missing"
+                self.ex(REVIEW_KIND, inv, po=inv["po_number"], reason=reason, sources=[hs.get(field)])
         if not inv["line_review"]:
             sum_lines = sum((l["line_amount"] for l in inv["lines"]), D(0))
             if inv["subtotal"] is not None and inv["subtotal"] != sum_lines:
