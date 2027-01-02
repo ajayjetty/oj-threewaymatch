@@ -169,7 +169,11 @@ class Engine:
         else:
             on_file = supplier["tax_id"] if supplier else None
             # 4 supplier
-            if inv.get("supplier_tax_id") and on_file and canon_id(inv["supplier_tax_id"]) != canon_id(on_file):
+            if not inv.get("supplier_tax_id"):
+                self.ex(REVIEW_KIND, inv, po=po["po_number"],
+                        reason="supplier tax ID is blank on the invoice; supplier could not be verified",
+                        sources=[supplier["src"]] if supplier else [])
+            elif on_file and canon_id(inv["supplier_tax_id"]) != canon_id(on_file):
                 self.ex("supplier_mismatch", inv, po=po["po_number"],
                         values={"printed": canon_id(inv["supplier_tax_id"]), "on_file": canon_id(on_file)},
                         sources=[hs.get("supplier_tax_id"), supplier["src"]])
