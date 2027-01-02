@@ -167,7 +167,7 @@ class Checks(unittest.TestCase):
         self.assertIn("invoices/A01.txt", reviewed)
         self.assertNotIn("invoices/A01.txt", {e["doc"] for e in res["exceptions"] if e["kind"] != "needs_review"})
 
-    def test_edi_conflicting_header_across_rows_flagged(self):
+    def _run_edi_variant(self, mutate_lines):
         import shutil
         import tempfile
         with tempfile.TemporaryDirectory() as d:
@@ -176,25 +176,72 @@ class Checks(unittest.TestCase):
             p = os.path.join(tmp, "invoices_edi.csv")
             with open(p, encoding="utf-8") as f:
                 lines = f.read().splitlines()
-            # Row 3 (index 2) is the 2nd row of HPE-55120: change subtotal 466.40 -> 999.00
-            lines[2] = lines[2].replace(",466.40,", ",999.00,", 1)
+            mutate_lines(lines)
             with open(p, "w", encoding="utf-8", newline="\n") as f:
                 f.write("\n".join(lines) + "\n")
             res, _ = pipeline.run(tmp, "off")
-            inv = next(i for i in res["invoices"] if i["doc"] == "invoices_edi.csv@L2")
-            self.assertEqual(inv["status"], "review")
-            ex = [e for e in res["exceptions"] if e["doc"] == "invoices_edi.csv@L2" and e["kind"] == "needs_review"]
-            self.assertTrue(ex)
-            self.assertIn("subtotal", ex[0]["reason"])
-            self.assertEqual({(s["file"], s["line"]) for s in ex[0]["sources"]},
-                             {("invoices_edi.csv", 2), ("invoices_edi.csv", 3)})
-            # Equivalent numeric formatting (466.4 vs 466.40) stays clear
-            lines[2] = lines[2].replace(",999.00,", ",466.4,", 1)
-            with open(p, "w", encoding="utf-8", newline="\n") as f:
-                f.write("\n".join(lines) + "\n")
-            res2, _ = pipeline.run(tmp, "off")
-            inv2 = next(i for i in res2["invoices"] if i["doc"] == "invoices_edi.csv@L2")
-            self.assertEqual(inv2["status"], "clear")
+            return res
+
+    def test_edi_conflicting_header_across_rows_flagged(self):
+        # Row 3 (index 2) is the 2nd row of HPE-55120: change subtotal 466.40 -> 999.00
+        res = self._run_edi_variant(lambda ls: ls.__setitem__(2, ls[2].replace(",466.40,", ",999.00,", 1)))
+        inv = next(i for i in res["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+        self.assertEqual(inv["status"], "review")
+        ex = [e for e in res["exceptions"] if e["doc"] == "invoices_edi.csv@L2" and e["kind"] == "needs_review"]
+        self.assertTrue(ex)
+        self.assertIn("subtotal", ex[0]["reason"])
+        self.assertEqual({(s["file"], s["line"]) for s in ex[0]["sources"]},
+                         {("invoices_edi.csv", 2), ("invoices_edi.csv", 3)})
+        # Equivalent numeric formatting (466.4 vs 466.40) stays clear
+        res2 = self._run_edi_variant(lambda ls: ls.__setitem__(2, ls[2].replace(",466.40,", ",466.4,", 1)))
+        inv2 = next(i for i in res2["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+        self.assertEqual(inv2["status"], "clear")
+
+    def test_edi_header_conflict_still_runs_other_checks(self):
+        def mutate(ls):
+            # Row 2 (index 1): raise unit_price 0.61 -> 0.71 and line_amount 305.00 -> 355.00 (price mismatch)
+            ls[1] = ls[1].replace(",0.61,305.00,", ",0.71,355.00,", 1)
+            # Row 3 (index 2): conflicting subtotal 466.40 -> 999.00
+            ls[2] = ls[2].replace(",466.40,", ",999.00,", 1)
+        res = self._run_edi_variant(mutate)
+        kinds = self.kinds(res, "invoices_edi.csv@L2")
+        self.assertIn("needs_review", kinds)
+        self.assertIn("price_mismatch", kinds)
+
+    def test_edi_same_id_written_two_ways_not_flagged(self):
+        def mutate(ls):
+            ls[2] = ls[2].replace("US-19-6640385", "US196640385", 1).replace("PO-34050", "po 34050", 1)
+        res = self._run_edi_variant(mutate)
+        inv = next(i for i in res["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+        self.assertEqual(inv["status"], "clear")
+        self.assertEqual(self.kinds(res, "invoices_edi.csv@L2"), [])
+
+    def test_edi_blank_header_on_later_rows_not_flagged(self):
+        import csv as _csv
+        def mutate(ls):
+            rows = list(_csv.reader(ls))
+            hdr = rows[0]
+            blank_cols = [hdr.index(c) for c in ("invoice_date", "supplier_tax_id", "po_number", "currency",
+                                                 "subtotal", "tax_total", "total")]
+            for r in rows[2:4]:  # 2nd and 3rd rows of HPE-55120
+                for idx in blank_cols:
+                    r[idx] = ""
+            ls[:] = [",".join(r) for r in rows]
+        res = self._run_edi_variant(mutate)
+        inv = next(i for i in res["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+        self.assertEqual(inv["status"], "clear")
+        self.assertEqual(self.kinds(res, "invoices_edi.csv@L2"), [])
+
+    def test_edi_blank_header_on_first_row_flagged_as_blank(self):
+        # Row 2 (index 1, first row of HPE-55120): blank subtotal while rows 3 and 4 have 466.40
+        res = self._run_edi_variant(lambda ls: ls.__setitem__(1, ls[1].replace(",466.40,", ",,", 1)))
+        inv = next(i for i in res["invoices"] if i["doc"] == "invoices_edi.csv@L2")
+        self.assertEqual(inv["status"], "review")
+        ex = [e for e in res["exceptions"] if e["doc"] == "invoices_edi.csv@L2" and e["kind"] == "needs_review"]
+        self.assertTrue(ex)
+        self.assertIn("blank", ex[0]["reason"])
+        self.assertNotIn("None", ex[0]["reason"])
+        self.assertTrue({("invoices_edi.csv", 2), ("invoices_edi.csv", 3)} <= {(s["file"], s["line"]) for s in ex[0]["sources"]})
 
 
 class Baseline(unittest.TestCase):
