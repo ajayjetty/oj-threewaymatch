@@ -1,8 +1,8 @@
 """Free tests: no key, no network. python -m unittest discover tests"""
-import ast
-import copy
-import json
+import csv
 import os
+import shutil
+import tempfile
 import threading
 import unittest
 import urllib.request
@@ -167,7 +167,35 @@ class Checks(unittest.TestCase):
         self.assertIn("invoices/A01.txt", reviewed)
         self.assertNotIn("invoices/A01.txt", {e["doc"] for e in res["exceptions"] if e["kind"] != "needs_review"})
 
+class InvalidPoLine(unittest.TestCase):
+    def test_alphabetic_po_line_is_sent_to_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = os.path.join(tmp, "dev")
+            shutil.copytree(SET("dev"), folder)
 
+            path = os.path.join(folder, "invoices_edi.csv")
+            with open(path, newline="") as f:
+                reader = csv.DictReader(f)
+                fieldnames = reader.fieldnames
+                rows = list(reader)
+
+            target = next(r for r in rows if r["invoice_number"] == "KF-88174")
+            target["po_line"] = "ABC"
+
+            with open(path, "w", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=fieldnames)
+                writer.writeheader()
+                writer.writerows(rows)
+
+            data = ingest.load_set(folder)
+
+            invalid = next(d for d in data["csv_docs"] if d["number"] == "KF-88174")
+            self.assertEqual(invalid["lines"], [])
+            self.assertIn(1, invalid["line_review"])
+            self.assertEqual(invalid["line_review"][1], "PO line number does not parse")
+
+            remaining = next(d for d in data["csv_docs"] if d["number"] == "KF-88190")
+            self.assertTrue(remaining["lines"])
 class Baseline(unittest.TestCase):
     def test_b1_names_no_kinds(self):
         for s in ("dev", "heldout"):

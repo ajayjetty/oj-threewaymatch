@@ -98,11 +98,15 @@ def load_set(folder):
             docs.append(cur)
         cur["_last"] = n
         vals = [num(r[k]) for k in ("line_no", "quantity", "unit_price", "line_amount")]
-        if any(v is None for v in vals):
-            cur["line_review"][len(cur["lines"]) + 1] = "a number does not parse"
-            rejected.append({"file": "invoices_edi.csv", "line": n, "reason": "a number does not parse"})
+        po_line = num(r["po_line"]) if r["po_line"] else None
+
+        if any(v is None for v in vals) or (r["po_line"] and po_line is None):
+            reason = "PO line number does not parse" if r["po_line"] and po_line is None else "a number does not parse"
+            cur["line_review"][len(cur["lines"]) + 1] = reason
+            rejected.append({"file": "invoices_edi.csv", "line": n, "reason": reason})
             continue
-        cur["lines"].append({"line_no": int(vals[0]), "po_line": int(num(r["po_line"])) if r["po_line"] else None,
+
+        cur["lines"].append({"line_no": int(vals[0]), "po_line": int(po_line) if po_line is not None else None,
                              "sku": canon_id(r["sku"]), "supplier_part": "", "quantity": vals[1], "unit": r["unit"],
                              "pack_size": None, "unit_price": vals[2], "line_amount": vals[3], "quantity_rejected": None,
                              "src": src("invoices_edi.csv", n)})
