@@ -222,6 +222,101 @@ class Page(unittest.TestCase):
         finally:
             httpd.shutdown()
 
+    def test_blank_supplier_tax_id_flagged_for_review(self):
+        from tri.match import run, REVIEW_KIND
+        from tri.money import D
+
+        data = {
+            "settings": {
+                "price_tolerance": "0.01",
+                "line_tolerance": "0.01",
+                "tax_rates": {"STD": "0.10"},
+            },
+            "suppliers": {
+                "S1": {"id": "S1", "name": "Acme Corp", "tax_id": "TAX-999", "src": "suppliers.csv:2"}
+            },
+            "pos": {
+                "PO100": {
+                    "po_number": "PO100",
+                    "supplier_id": "S1",
+                    "currency": "USD",
+                    "lines": {
+                        "1": {
+                            "po_line": "1",
+                            "sku": "SKU-1",
+                            "quantity": D("2"),
+                            "unit": "ea",
+                            "unit_price": D("10.00"),
+                            "src": "pos.csv:2",
+                        }
+                    },
+                }
+            },
+            "items": {
+                "SKU-1": {"sku": "SKU-1", "base_unit": "ea", "tax_code": "STD", "src": "items.csv:2"}
+            },
+            "units": {},
+            "rejected_rows": [],
+        }
+
+        docs = [
+            {
+                "kind": "receipt",
+                "doc": "rec1",
+                "po_number": "PO100",
+                "review": [],
+                "line_review": {},
+                "lines": [
+                    {
+                        "line_no": "1",
+                        "po_line": "1",
+                        "sku": "SKU-1",
+                        "quantity": D("2"),
+                        "unit": "ea",
+                        "accepted": D("2"),
+                        "src": "rec1:1",
+                    }
+                ],
+            },
+            {
+                "kind": "invoice",
+                "doc": "inv1",
+                "number": "INV-001",
+                "date": "2027-01-02",
+                "po_number": "PO100",
+                "supplier_tax_id": "",
+                "currency": "USD",
+                "subtotal": D("20.00"),
+                "tax_total": D("2.00"),
+                "total": D("22.00"),
+                "header_src": {"po_number": "inv1:1", "total": "inv1:2", "tax_total": "inv1:3", "number": "inv1:4"},
+                "review": [],
+                "line_review": {},
+                "lines": [
+                    {
+                        "line_no": "1",
+                        "po_line": "1",
+                        "sku": "SKU-1",
+                        "quantity": D("2"),
+                        "unit": "ea",
+                        "unit_price": D("10.00"),
+                        "line_amount": D("20.00"),
+                        "src": "inv1:line1",
+                    }
+                ],
+            },
+        ]
+
+        res = run(data, docs)
+        inv = res["invoices"][0]
+        self.assertEqual(inv["status"], "review")
+        self.assertTrue(
+            any(
+                e["kind"] == REVIEW_KIND and "tax id" in e.get("reason", "").lower()
+                for e in res["exceptions"]
+            ),
+            f"Expected blank supplier tax ID review exception, got: {res['exceptions']}",
+        )
 
 if __name__ == "__main__":
     unittest.main()
