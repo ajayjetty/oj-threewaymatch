@@ -1,5 +1,7 @@
 """Free tests: no key, no network. python -m unittest discover tests"""
+import ast
 import csv
+import json
 import os
 import shutil
 import tempfile
@@ -194,7 +196,39 @@ class InvalidPoLine(unittest.TestCase):
             self.assertIn(1, invalid["line_review"])
             self.assertEqual(invalid["line_review"][1], "PO line number does not parse")
 
-            remaining = next(d for d in data["csv_docs"] if d["number"] == "KF-88190")
+            remaining = next(d for d in data["csv_docs"] if d["number"] == "KF-88201")
+            self.assertTrue(remaining["lines"])
+
+    def test_fractional_po_line_is_sent_to_review(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = os.path.join(tmp, "dev")
+            shutil.copytree(SET("dev"), folder)
+
+            path = os.path.join(folder, "invoices_edi.csv")
+            with open(path, newline="") as f:
+                reader = csv.DictReader(f)
+                fieldnames = reader.fieldnames
+                rows = list(reader)
+
+            target = next(r for r in rows if r["invoice_number"] == "KF-88174")
+            target["po_line"] = "1.9"
+
+            with open(path, "w", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=fieldnames)
+                writer.writeheader()
+                writer.writerows(rows)
+
+            data = ingest.load_set(folder)
+
+            invalid = next(d for d in data["csv_docs"] if d["number"] == "KF-88174")
+            self.assertEqual(invalid["lines"], [])
+            self.assertIn(1, invalid["line_review"])
+            self.assertEqual(
+                invalid["line_review"][1],
+                "PO line number must be a whole number",
+            )
+
+            remaining = next(d for d in data["csv_docs"] if d["number"] == "KF-88201")
             self.assertTrue(remaining["lines"])
 class Baseline(unittest.TestCase):
     def test_b1_names_no_kinds(self):

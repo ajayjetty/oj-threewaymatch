@@ -100,11 +100,27 @@ def load_set(folder):
         vals = [num(r[k]) for k in ("line_no", "quantity", "unit_price", "line_amount")]
         po_line = num(r["po_line"]) if r["po_line"] else None
 
-        if any(v is None for v in vals) or (r["po_line"] and po_line is None):
-            reason = "PO line number does not parse" if r["po_line"] and po_line is None else "a number does not parse"
+        invalid_po_line = (
+            bool(r["po_line"])
+            and (
+                po_line is None
+                or po_line != po_line.to_integral_value()
+            )
+        )
+
+        if any(v is None for v in vals) or invalid_po_line:
+            if r["po_line"] and po_line is None:
+                reason = "PO line number does not parse"
+            elif invalid_po_line:
+                reason = "PO line number must be a whole number"
+            else:
+                reason = "a number does not parse"
+
             cur["line_review"][len(cur["lines"]) + 1] = reason
             rejected.append({"file": "invoices_edi.csv", "line": n, "reason": reason})
             continue
+
+
 
         cur["lines"].append({"line_no": int(vals[0]), "po_line": int(po_line) if po_line is not None else None,
                              "sku": canon_id(r["sku"]), "supplier_part": "", "quantity": vals[1], "unit": r["unit"],
