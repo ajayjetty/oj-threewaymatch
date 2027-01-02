@@ -87,15 +87,39 @@ def load_set(folder):
                            "src": src("receipts.csv", n)})
     # electronic invoices: one document per invoice number and run of rows
     cur = None
+    header_cols = (("date", "invoice_date", False), ("po_number", "po_number", False),
+                   ("supplier_tax_id", "supplier_tax_id", False), ("currency", "currency", False),
+                   ("subtotal", "subtotal", True), ("tax_total", "tax_total", True), ("total", "total", True))
+    id_fields = {"po_number", "supplier_tax_id"}
     for n, r in _rows(os.path.join(folder, "invoices_edi.csv")):
+        raw_hdr = {f: (r[col] or "").strip() for f, col, _ in header_cols}
+        header = {f: (num(raw_hdr[f]) if is_num else raw_hdr[f]) for f, _, is_num in header_cols}
         if cur is None or cur["number"] != r["invoice_number"] or cur["_last"] != n - 1:
             cur = _doc(f"invoices_edi.csv@L{n}", "invoice", "csv", "invoices_edi.csv")
-            cur.update(number=r["invoice_number"], date=r["invoice_date"], po_number=r["po_number"],
-                       supplier_tax_id=r["supplier_tax_id"], currency=r["currency"], subtotal=num(r["subtotal"]),
-                       tax_total=num(r["tax_total"]), total=num(r["total"]))
-            for f in ("number", "date", "po_number", "supplier_tax_id", "subtotal", "tax_total", "total"):
+            cur.update(number=r["invoice_number"], **header)
+            cur["_header_raw"] = raw_hdr
+            for f in ("number", "date", "po_number", "supplier_tax_id", "currency", "subtotal", "tax_total", "total"):
                 cur["header_src"][f] = src("invoices_edi.csv", n)
             docs.append(cur)
+        else:
+            for f, _, _ in header_cols:
+                raw_val = raw_hdr[f]
+                if not raw_val:
+                    continue  # blank on a later row is allowed
+                first_raw = cur["_header_raw"][f]
+                val = header[f]
+                same = (canon_id(val) == canon_id(cur[f])) if f in id_fields else (val == cur[f])
+                if not same:
+                    first_src = cur["header_src"][f]
+                    row_src = src("invoices_edi.csv", n)
+                    first_disp = "blank" if not first_raw else (cur[f] if cur[f] is not None else first_raw)
+                    row_disp = val if val is not None else raw_val
+                    cur["header_review"].append(
+                        f"{f.replace('_', ' ')} differs across rows ({first_disp} on line {first_src['line']}, "
+                        f"{row_disp} on line {n})")
+                    for s_ in (first_src, row_src):
+                        if s_ not in cur["header_review_src"]:
+                            cur["header_review_src"].append(s_)
         cur["_last"] = n
         vals = [num(r[k]) for k in ("line_no", "quantity", "unit_price", "line_amount")]
         if any(v is None for v in vals):
@@ -108,6 +132,7 @@ def load_set(folder):
                              "src": src("invoices_edi.csv", n)})
     for d in docs:
         d.pop("_last", None)
+        d.pop("_header_raw", None)
 
     texts = []
     for sub, kind in (("invoices", "invoice"), ("receipts", "receipt")):
@@ -124,4 +149,4 @@ def load_set(folder):
 def _doc(doc_id, kind, source, file):
     return {"doc": doc_id, "kind": kind, "source": source, "file": file, "number": None, "date": None, "po_number": None,
             "supplier_tax_id": None, "currency": None, "subtotal": None, "tax_total": None, "total": None,
-            "header_src": {}, "lines": [], "review": [], "line_review": {}}
+            "header_src": {}, "lines": [], "review": [], "header_review": [], "header_review_src": [], "line_review": {}}

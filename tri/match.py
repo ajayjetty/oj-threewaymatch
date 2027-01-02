@@ -182,6 +182,9 @@ class Engine:
 
         tol_p, tol_l = D(self.s["price_tolerance"]), D(self.s["line_tolerance"])
         cur = inv["currency"]
+        if inv.get("header_review"):
+            self.ex(REVIEW_KIND, inv, po=inv["po_number"], reason="; ".join(inv["header_review"]),
+                    sources=inv.get("header_review_src"))
         for n, why in inv["line_review"].items():
             self.ex(REVIEW_KIND, inv, line_no=n, po=inv["po_number"], reason=why)
         for line, pl, item, base, f_inv, why, uwhy in links:
